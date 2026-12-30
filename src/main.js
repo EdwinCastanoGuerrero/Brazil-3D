@@ -1,11 +1,18 @@
 import './estilo.css';
 import gsap from 'gsap';
 import { criarMapa } from './mapa.js';
+import { PODERES } from './poderes.js';
+import { montarGuia, montarSobre } from './janelas.js';
+import { PAIS, REGIOES } from './regioes.js';
 
 const $ = (id) => document.getElementById(id);
 const base = import.meta.env.BASE_URL;
 const LIMITE = 12; // pessoas mostradas antes de "Mostrar todos"
-const estado = { uf: 'BR', periodo: 'hoje', poder: 'executivo' };
+// "periodo" vazio: o site abre no mandato em vigor, conforme a data de posse de cada poder.
+const estado = { uf: 'BR', periodo: null, poder: 'executivo' };
+const hoje = (import.meta.env.DEV && new URLSearchParams(location.search).get('data')) // ?data=2027-02-01 simula outro dia
+  || new Date().toLocaleDateString('sv-SE', { timeZone: 'America/Sao_Paulo' });
+const emVigor = (dados, poder) => (hoje >= dados.inicio[poder] ? 'proximo' : 'hoje');
 const cache = new Map();
 let mapa;
 
@@ -43,9 +50,16 @@ function retrato(p) {
   return img;
 }
 
-const PODERES = { executivo: 'Executivo', legislativo: 'Legislativo', judiciario: 'Judiciário' };
+const abrirGuia = montarGuia(criar);
+$('abrir-guia').onclick = () => abrirGuia();
+function explicacao(poder) {
+  const b = criar('button', { type: 'button', textContent: 'Ver explicação' });
+  b.onclick = () => abrirGuia(poder);
+  return criar('div', { className: 'explica' }, criar('p', {}, `${PODERES[poder].resumo} `, b));
+}
+
 function chefes(dados) {
-  $('chefes').replaceChildren(...Object.entries(PODERES).flatMap(([poder, rotulo]) => dados.chefes[poder].map((p) => {
+  $('chefes').replaceChildren(...Object.entries(PODERES).flatMap(([poder, { nome: rotulo }]) => dados[estado.periodo ?? emVigor(dados, poder)].chefes[poder].map((p) => {
     const b = criar('button', { type: 'button' }, retrato(p), criar('span', { className: 'texto' },
       criar('small', { textContent: rotulo }),
       criar('b', { textContent: p.nome }),
@@ -117,7 +131,6 @@ async function mostrar() {
   $('voltar').hidden = uf === 'BR';
   document.body.classList.toggle('no-estado', uf !== 'BR');
   $('estado').value = uf;
-  for (const b of document.querySelectorAll('[data-periodo]')) b.setAttribute('aria-pressed', b.dataset.periodo === periodo);
   for (const b of document.querySelectorAll('[data-poder]')) {
     b.setAttribute('aria-selected', b.dataset.poder === poder);
     b.tabIndex = b.dataset.poder === poder ? 0 : -1;
@@ -133,10 +146,20 @@ async function mostrar() {
   }
   if (uf !== estado.uf || periodo !== estado.periodo || poder !== estado.poder) return; // já mudou
   $('nome').textContent = dados.nome;
+  const { cor, texto } = REGIOES[dados.regiao] ?? PAIS;
+  $('painel').style.setProperty('--regiao', cor);
+  $('painel').style.setProperty('--sobre-regiao', texto);
   $('sub').textContent = uf === 'BR' ? 'Governo federal' : `Região ${dados.regiao}`;
-  chefes(dados[periodo]);
+  const vigente = emVigor(dados, poder);
+  const aberto = periodo ?? vigente;
+  for (const b of document.querySelectorAll('[data-periodo]')) {
+    b.setAttribute('aria-pressed', b.dataset.periodo === aberto);
+    b.querySelector('small').textContent = { hoje: vigente === 'hoje' ? 'no cargo hoje' : 'mandato anterior', proximo: vigente === 'proximo' ? 'no cargo hoje' : 'eleitos em 2026' }[b.dataset.periodo];
+    if (poder === 'judiciario' && b.dataset.periodo !== vigente) b.querySelector('small').textContent = vigente === 'hoje' ? 'a seguir' : 'antes';
+  }
+  chefes(dados);
   for (const b of $('chefes').children) b.setAttribute('aria-pressed', b.dataset.chefe === poder);
-  alvo.replaceChildren(...dados[periodo][poder].map(grupo));
+  alvo.replaceChildren(explicacao(poder), ...dados[aberto][poder].map(grupo));
   alvo.scrollTop = 0;
   if (!matchMedia('(prefers-reduced-motion: reduce)').matches) gsap.fromTo(alvo, { opacity: 0, y: 8 }, { opacity: 1, y: 0, duration: 0.3, clearProps: 'all' });
 }
@@ -152,11 +175,17 @@ const doEndereco = () => {
   return [...$('estado').options].some((o) => o.value === uf) ? uf : 'BR';
 };
 
-const { estados } = await carregar('indice');
+const { estados, atualizado } = await carregar('indice');
+$('abrir-sobre').onclick = montarSobre(criar, dataBr(atualizado));
+$('legenda').append(...Object.entries(REGIOES).map(([nome, { cor }]) => {
+  const amostra = criar('i');
+  amostra.style.background = cor;
+  return criar('li', {}, amostra, nome);
+}));
 $('estado').append(...estados.map((e) => criar('option', { value: e.uf, textContent: e.nome })));
 $('estado').onchange = (ev) => escolher(ev.target.value);
 $('voltar').onclick = () => escolher('BR');
-document.querySelector('.periodo').onclick = (ev) => { if (ev.target.dataset.periodo) { estado.periodo = ev.target.dataset.periodo; mostrar(); } };
+document.querySelector('.periodo').onclick = (ev) => { const b = ev.target.closest('[data-periodo]'); if (b) { estado.periodo = b.dataset.periodo; mostrar(); } };
 const abas = [...document.querySelectorAll('[data-poder]')];
 const abrirAba = (b) => { estado.poder = b.dataset.poder; mostrar(); };
 abas.forEach((b, i) => {

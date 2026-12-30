@@ -61,7 +61,11 @@ const centrar = ([x, y]) => [(x - (x0 + x1) / 2) * escala, (y - (y0 + y1) / 2) *
 
 const raiz = new THREE.Group();
 raiz.name = 'Brasil';
-raiz.userData = { fonte: 'IBGE, API de Malhas v3', projecao: 'Lambert azimutal equivalente (-54, -14)' };
+raiz.userData = {
+  fonte: 'IBGE, API de Malhas v3',
+  projecao: 'Lambert azimutal equivalente (-54, -14)',
+  escala, centro: [(x0 + x1) / 2, (y0 + y1) / 2], // para desenhar paralelos e meridianos na mesma projeção
+};
 const material = new THREE.MeshStandardMaterial({ name: 'Estado', color: 0x12a84a, roughness: 0.5, metalness: 0 });
 
 for (const { info, poligonos } of formas) {

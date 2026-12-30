@@ -3,14 +3,41 @@ import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
 import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
 import gsap from 'gsap';
+import { REGIOES } from './regioes.js';
 
-const VERDE = new THREE.Color('#069a3b');
-const VERDE_HOVER = new THREE.Color('#22b858');
-const VERDE_FUNDO = new THREE.Color('#4f9d6b');
-const AMARELO = new THREE.Color('#ffcf1f');
+const PAPEL = new THREE.Color('#e4e6dc'); // para onde vão os estados que não estão em foco
+const BRANCO = new THREE.Color('#ffffff');
 const VISTA = { alvo: new THREE.Vector3(0, 0, 0.3), desvio: new THREE.Vector3(-2.6, 11.2, 9.6) };
 const calmo = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const dur = (s) => (calmo ? 0 : s);
+
+// Paralelos e meridianos, na mesma projeção de scripts/gerar-modelo.mjs.
+const rad = Math.PI / 180;
+function projetor({ escala, centro }) {
+  const [lon0, lat0] = [-54 * rad, -14 * rad];
+  return (lon, lat) => {
+    const l = lon * rad - lon0, f = lat * rad;
+    const k = Math.sqrt(2 / (1 + Math.sin(lat0) * Math.sin(f) + Math.cos(lat0) * Math.cos(f) * Math.cos(l)));
+    const x = k * Math.cos(f) * Math.sin(l);
+    const y = k * (Math.cos(lat0) * Math.sin(f) - Math.sin(lat0) * Math.cos(f) * Math.cos(l));
+    return new THREE.Vector3((x - centro[0]) * escala, 0.004, -(y - centro[1]) * escala);
+  };
+}
+function gradeGeografica(projetar) {
+  const grupo = new THREE.Group();
+  const serie = (a, b) => Array.from({ length: Math.abs(b - a) + 1 }, (_, i) => a + i * Math.sign(b - a));
+  const linha = (pontos, material) => {
+    const l = new THREE.Line(new THREE.BufferGeometry().setFromPoints(pontos), material);
+    l.computeLineDistances();
+    grupo.add(l);
+  };
+  const fina = new THREE.LineBasicMaterial({ color: '#9dc0cf' });
+  const tracejada = new THREE.LineDashedMaterial({ color: '#5b8ba1', dashSize: 0.12, gapSize: 0.08 });
+  for (let lon = -110; lon <= 0; lon += 10) linha(serie(-60, 35).map((lat) => projetar(lon, lat)), fina);
+  for (let lat = -60; lat <= 30; lat += 10) linha(serie(-110, 0).map((lon) => projetar(lon, lat)), lat ? fina : tracejada);
+  linha(serie(-110, 0).map((lon) => projetar(lon, -23.44)), tracejada);
+  return grupo;
+}
 
 export async function criarMapa({ cena: el, rotulos: elRotulos, aoEscolher }) {
   const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
@@ -36,9 +63,9 @@ export async function criarMapa({ cena: el, rotulos: elRotulos, aoEscolher }) {
   sol.shadow.radius = 5;
   sol.shadow.normalBias = 0.02;
   Object.assign(sol.shadow.camera, { left: -8, right: 8, top: 8, bottom: -8, near: 1, far: 30 });
-  cena.add(sol, new THREE.HemisphereLight('#ffffff', '#b9d6c4', 0.45));
+  cena.add(sol, new THREE.HemisphereLight('#ffffff', '#c5d6dd', 0.45));
 
-  const chao = new THREE.Mesh(new THREE.PlaneGeometry(60, 60), new THREE.ShadowMaterial({ color: '#0d2a1b', opacity: 0.2 }));
+  const chao = new THREE.Mesh(new THREE.PlaneGeometry(60, 60), new THREE.ShadowMaterial({ color: '#0f3346', opacity: 0.22 }));
   chao.rotation.x = -Math.PI / 2;
   chao.receiveShadow = true;
   cena.add(chao);
@@ -48,26 +75,40 @@ export async function criarMapa({ cena: el, rotulos: elRotulos, aoEscolher }) {
   const estados = new Map();
   for (const malha of brasil.children) {
     malha.material = malha.material.clone();
-    malha.material.color.copy(VERDE);
     malha.castShadow = malha.receiveShadow = true;
-    const { uf, rotulo, folga } = malha.userData;
+    const { uf, rotulo, folga, regiao } = malha.userData;
+    const { cor, texto } = REGIOES[regiao];
+    const cheia = new THREE.Color(cor);
+    malha.material.color.copy(cheia);
     const span = document.createElement('span');
     span.textContent = uf;
+    span.style.setProperty('--sobre', texto);
     elRotulos.append(span);
-    estados.set(uf, { malha, span, folga, ancora: new THREE.Vector3(...rotulo) });
+    estados.set(uf, { malha, span, folga, cheia, clara: cheia.clone().lerp(PAPEL, 0.72), acesa: cheia.clone().lerp(BRANCO, 0.22), ancora: new THREE.Vector3(...rotulo) });
   }
   cena.add(brasil);
+
+  const projetar = projetor(brasil.userData);
+  cena.add(gradeGeografica(projetar));
+  const nomes = [['Oceano Atlântico', -41.5, -28, 'mar'], ['Equador', -37, 0, 'linha'], ['Trópico de Capricórnio', -64, -23.44, 'linha']].map(([texto, lon, lat, classe]) => {
+    const span = document.createElement('span');
+    span.textContent = texto;
+    span.className = classe;
+    elRotulos.append(span);
+    return { span, ancora: projetar(lon, lat) };
+  });
 
   let escolhido = 'BR';
   let sobre = null;
 
   function pintar() {
-    for (const [uf, { malha, span }] of estados) {
+    for (const [uf, { malha, span, cheia, clara, acesa }] of estados) {
       const ativo = uf === escolhido;
-      const cor = ativo ? AMARELO : uf === sobre ? VERDE_HOVER : escolhido === 'BR' ? VERDE : VERDE_FUNDO;
+      const cor = ativo ? cheia : uf === sobre ? acesa : escolhido === 'BR' ? cheia : clara;
       gsap.to(malha.material.color, { r: cor.r, g: cor.g, b: cor.b, duration: dur(0.35), overwrite: true });
       gsap.to(malha.position, { y: ativo ? 0.45 : uf === sobre ? 0.14 : 0, duration: dur(ativo ? 0.7 : 0.35), ease: ativo ? 'back.out(1.6)' : 'power2.out', overwrite: true });
       span.classList.toggle('ativo', ativo);
+      span.classList.toggle('apagado', !ativo && uf !== sobre && escolhido !== 'BR');
     }
   }
 
@@ -141,7 +182,12 @@ export async function criarMapa({ cena: el, rotulos: elRotulos, aoEscolher }) {
 
   // Siglas: estados pequenos demais no zoom atual ficam sem sigla até aproximar.
   const v = new THREE.Vector3();
+  const levar = (span) => { span.style.transform = `translate(${((v.x + 1) / 2) * innerWidth}px, ${((1 - v.y) / 2) * innerHeight}px) translate(-50%, -50%)`; };
   function posicionarRotulos() {
+    for (const { span, ancora } of nomes) {
+      v.copy(ancora).project(camera);
+      levar(span);
+    }
     const pxPorUnidade = innerHeight / (2 * Math.tan((camera.fov * Math.PI) / 360) * camera.position.distanceTo(controles.target));
     for (const [uf, { malha, span, ancora, folga }] of estados) {
       v.copy(ancora);
@@ -149,7 +195,7 @@ export async function criarMapa({ cena: el, rotulos: elRotulos, aoEscolher }) {
       v.project(camera);
       const visivel = v.z < 1 && (folga * pxPorUnidade > 9 || uf === escolhido || uf === sobre);
       span.style.opacity = visivel ? 1 : 0;
-      span.style.transform = `translate(${((v.x + 1) / 2) * innerWidth}px, ${((1 - v.y) / 2) * innerHeight}px) translate(-50%, -50%)`;
+      levar(span);
     }
   }
 

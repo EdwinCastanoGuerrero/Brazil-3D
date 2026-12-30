@@ -1,5 +1,5 @@
 {
-  "_leia": "hoje = direção atual do Tribunal de Justiça; proximo = direção já eleita. Sem \"proximo\", a gestão atual continua em 2027.",
+  "_leia": "hoje = direção atual do Tribunal de Justiça; proximo = direção já eleita. Sem \"proximo\", a gestão atual continua em 2027. \"inicio\" = dia em que o site passa a abrir na nova direção; sem data exata na fonte, usa um dia em que a troca já deve ter ocorrido.",
   "hoje": {
     "AC": {
       "nota": "Biênio 2025-2027.",
@@ -705,7 +705,8 @@
         "nome": "A Gazeta do Acre",
         "url": "https://agazetadoacre.com/2026/10/noticias/geral/desembargador-junior-alberto-e-eleito-presidente-do-tribunal-de-justica-do-acre-para-o-bienio-2027-2029/",
         "consulta": "2026-12-29"
-      }
+      },
+      "inicio": "2027-03-01"
     },
     "AL": {
       "nota": "Biênio 2027-2028, com início em 15/01/2027.",
@@ -727,7 +728,8 @@
         "nome": "Gazeta de Alagoas",
         "url": "https://www.gazetadealagoas.com.br/politica/933093/joao-luiz-lessa-e-eleito-presidente-do-tjal-para-bienio-2027-2028",
         "consulta": "2026-12-29"
-      }
+      },
+      "inicio": "2027-01-15"
     },
     "AM": {
       "nota": "Biênio 2027-2028, com posse nos primeiros dias de janeiro de 2027.",
@@ -749,7 +751,8 @@
         "nome": "TJAM",
         "url": "https://www.tjam.jus.br/index.php/menu/sala-de-imprensa/18033-desembargadores-airton-gentil-onilza-gerth-e-vania-marinho-sao-escolhidos-para-dirigir-o-tjam-no-bienio-2027-2028",
         "consulta": "2026-12-29"
-      }
+      },
+      "inicio": "2027-01-10"
     },
     "AP": {
       "nota": "Biênio 2027-2029, com posse em 26/02/2027.",
@@ -771,7 +774,8 @@
         "nome": "Blog de Rocha",
         "url": "https://www.blogderocha.com.br/tjap-elege-os-novos-dirigentes-do-judiciario-amapaense-para-o-bienio-2027-2029/",
         "consulta": "2026-12-29"
-      }
+      },
+      "inicio": "2027-02-26"
     },
     "CE": {
       "nota": "Biênio 2027-2029, com posse em 22/01/2027.",
@@ -793,7 +797,8 @@
         "nome": "TJCE",
         "url": "https://www.tjce.jus.br/noticias/pleno-do-tjce-elege-dirigentes-para-o-bienio-2027-2029/",
         "consulta": "2026-12-29"
-      }
+      },
+      "inicio": "2027-01-22"
     },
     "GO": {
       "nota": "Biênio 2027-2029, com posse em fevereiro de 2027.",
@@ -811,7 +816,8 @@
         "nome": "Rota Jurídica",
         "url": "https://www.rotajuridica.com.br/?p=180392",
         "consulta": "2026-12-29"
-      }
+      },
+      "inicio": "2027-03-01"
     },
     "MS": {
       "nota": "Biênio 2027-2028, com posse em 29/01/2027.",
@@ -833,7 +839,8 @@
         "nome": "O Estado Online",
         "url": "https://oestadoonline.com.br/politica/posse-do-presidente-eleito-do-tribunal-de-justica-do-mato-grosso-do-sul-tem-data-marcada/",
         "consulta": "2026-12-29"
-      }
+      },
+      "inicio": "2027-01-29"
     },
     "MT": {
       "nota": "Biênio 2027-2028. A posse foi em 18/12/2026 e a gestão começa em 01/01/2027.",
@@ -855,7 +862,8 @@
         "nome": "Olhar Direto",
         "url": "https://www.olhardireto.com.br/juridico/noticias/nova-gestao-do-tjmt-toma-posse-nesta-sexta-lindote-assume-a-presidencia-em-2027",
         "consulta": "2026-12-29"
-      }
+      },
+      "inicio": "2027-01-01"
     },
     "PA": {
       "nota": "Biênio 2027-2029, com posse em fevereiro de 2027.",
@@ -877,7 +885,8 @@
         "nome": "Diário do Pará",
         "url": "https://diariodopara.com.br/para/tjpa-elege-novo-presidente-para-o-bienio-2027-2029-veja-quem-assume/",
         "consulta": "2026-12-29"
-      }
+      },
+      "inicio": "2027-03-01"
     },
     "PB": {
       "nota": "Biênio 2027-2028. Data de posse não localizada.",
@@ -891,7 +900,8 @@
         "nome": "A União",
         "url": "https://auniao.pb.gov.br/noticias/caderno_politicas/tjpb-define-nova-mesa-diretora",
         "consulta": "2026-12-29"
-      }
+      },
+      "inicio": "2027-03-01"
     },
     "PI": {
       "nota": "Biênio 2027-2028. Data de posse não localizada.",
@@ -913,7 +923,8 @@
         "nome": "Associação dos Magistrados Piauienses",
         "url": "https://www.amapi.org.br/desembargador-agrimar-rodrigues-e-eleito-presidente-do-tjpi-para-o-bienio-2027-2028/",
         "consulta": "2026-12-29"
-      }
+      },
+      "inicio": "2027-03-01"
     },
     "PR": {
       "nota": "Biênio 2027-2028. Data de posse não localizada.",
@@ -931,7 +942,8 @@
         "nome": "Bem Paraná",
         "url": "https://www.bemparana.com.br/noticias/politica/jucimar-novochadlo-presidente-tjpr/",
         "consulta": "2026-12-29"
-      }
+      },
+      "inicio": "2027-03-01"
     },
     "RJ": {
       "nota": "Biênio 2027-2028. A imprensa informa posse em 19/02/2027.",
@@ -953,7 +965,8 @@
         "nome": "Diário do Rio",
         "url": "https://diariodorio.com/politica/2026/11/30/elton-leme-e-eleito-presidente-do-tribunal-de-justica-do-rio-com-132-votos.html",
         "consulta": "2026-12-29"
-      }
+      },
+      "inicio": "2027-02-19"
     },
     "RN": {
       "nota": "Biênio 2027-2028. Data de posse não localizada.",
@@ -975,7 +988,8 @@
         "nome": "Agora RN",
         "url": "https://agorarn.com.br/rn/glauber-rego-presidente-tjrn-2027-2028/",
         "consulta": "2026-12-29"
-      }
+      },
+      "inicio": "2027-03-01"
     },
     "RR": {
       "nota": "Biênio 2027-2029. Data de posse não localizada.",
@@ -989,7 +1003,8 @@
         "nome": "TJRR, notícia de 16/12/2026",
         "url": "https://www.tjrr.jus.br",
         "consulta": "2026-12-29"
-      }
+      },
+      "inicio": "2027-03-01"
     },
     "SE": {
       "nota": "Biênio 2027-2029, com posse no início de fevereiro de 2027.",
@@ -1011,7 +1026,8 @@
         "nome": "TJSE",
         "url": "https://agencia.tjse.jus.br/noticias/item/16953-pleno-do-tribunal-de-justica-de-sergipe-elege-mesa-diretora-para-o-bienio-2027-2029",
         "consulta": "2026-12-29"
-      }
+      },
+      "inicio": "2027-03-01"
     },
     "TO": {
       "nota": "Biênio 2027-2029. Data de posse não localizada.",
@@ -1025,7 +1041,8 @@
         "nome": "TJDFT",
         "url": "https://www.tjdft.jus.br/institucional/imprensa/noticias/2026/outubro/presidente-em-exercicio-do-tjdft-recebe-presidente-eleito-do-tjto-e-vice-almirante-da-marinha",
         "consulta": "2026-12-29"
-      }
+      },
+      "inicio": "2027-03-01"
     }
   }
 }

@@ -105,6 +105,12 @@ function completar({ tse, fotoTribunal, ...p }) {
 }
 const completarGrupo = (g) => ({ ...g, pessoas: g.pessoas.map(completar) });
 
+// O site separa os mandatos 2023-2026 ("hoje") e 2027-2030 ("proximo").
+// Depois da posse do Congresso, a Câmara e o Senado só devolvem a nova composição: ela vai
+// para "proximo", e "hoje" fica como foi gravado na última atualização antes da posse.
+const virou = HOJE >= posses.congresso.data;
+const congelado = async (uf) => JSON.parse(await readFile(`public/data/${uf}.json`, 'utf8')).hoje;
+
 const deputadas = new Set((await (await obter('https://dadosabertos.camara.leg.br/api/v2/deputados?siglaSexo=F&itens=200')).json()).dados.map((d) => d.id));
 const deputados = [];
 for (let url = 'https://dadosabertos.camara.leg.br/api/v2/deputados?itens=100&ordem=ASC&ordenarPor=nome'; url;) {
@@ -135,7 +141,7 @@ const F = {
 
 const mesaCamara = {
   titulo: 'Mesa Diretora da Câmara',
-  pessoas: (await (await obter('https://dadosabertos.camara.leg.br/api/v2/legislaturas/57/mesa')).json()).dados
+  pessoas: (await (await obter(`https://dadosabertos.camara.leg.br/api/v2/legislaturas/${virou ? 58 : 57}/mesa`)).json()).dados
     .filter((d) => !d.dataFim || d.dataFim > HOJE).sort((a, b) => a.codTitulo - b.codTitulo)
     .map((d) => ({ nome: d.nome, cargo: d.titulo, partido: d.siglaPartido, uf: d.siglaUf, foto: d.urlFoto })),
   fonte: F.camara,
@@ -186,19 +192,23 @@ for (const { id, sigla: uf, nome, regiao } of estados) {
   const mesa = completarGrupo(assembleias.estados[uf]);
   mesa.pessoas[0].cargo = `Presidente ${casaDe}`;
   const tj = structuredClone(tribunais.hoje[uf]);
+  if (tribunais.proximo[uf]) tj.nota += ` Direção seguinte, já eleita: ${tribunais.proximo[uf].nota[0].toLowerCase()}${tribunais.proximo[uf].nota.slice(1)}`;
   tj.pessoas[0].fotoTribunal = uf; // a foto do Consepre é a de quem preside hoje
-  const tribunal = (t) => [completarGrupo({ titulo: 'Tribunal de Justiça', ...t })];
+  const tribunal = ({ inicio, ...t }) => [completarGrupo({ titulo: 'Tribunal de Justiça', ...t })];
+  const mesaNova = assembleias.proximo?.[uf] && completarGrupo(assembleias.proximo[uf]);
+  if (mesaNova) mesaNova.pessoas[0].cargo = `Presidente ${casaDe}`;
   const locais = (l) => doUf(l).filter((e) => e.cargo === cargoLocal).map(pessoa).sort(cmp);
   const posseLocal = posses.assembleias[uf] ?? posses.assembleias.padrao;
   const dados = {
     uf, nome, regiao: regiao.nome, codigoIbge: id,
+    inicio: { executivo: posses.governador.data, legislativo: posses.congresso.data, judiciario: tribunais.proximo[uf]?.inicio ?? posses.governador.data },
     hoje: {
       executivo: [{ titulo: governo, ...g }],
       legislativo: [
         { titulo: `Presidência ${casaDe}`, ...mesa },
         { titulo: 'Senadores', pessoas: doUf(senadores).map(senHoje).sort(cmp), fonte: F.senado },
         { titulo: 'Deputados federais', pessoas: doUf(deputados.map(depHoje)).sort(cmp), fonte: F.camara },
-        { titulo: depNome, nota: `Eleitos em 2022 para a ${casa}. Licenças e suplentes em exercício não aparecem nesta lista.`, pessoas: locais(e22), fonte: F.tse22 },
+        { titulo: depNome, nota: `Eleitos em 2022 para a ${casa}. Licenças e suplentes em exercício não aparecem nesta lista.${posseLocal.data < posses.congresso.data ? ` Quem foi eleito em 2026 assume em ${posseLocal.data.split('-').reverse().join('/')}.` : ''}`, pessoas: locais(e22), fonte: F.tse22 },
       ],
       judiciario: tribunal(tj),
     },
@@ -208,8 +218,9 @@ for (const { id, sigla: uf, nome, regiao } of estados) {
         pessoas: chapa(e26, uf, 'GOVERNADOR').map(pessoa), fonte: F.tse26,
       }],
       legislativo: [
-        { titulo: 'Senadores', nota: posses.congresso.texto, pessoas: [...doUf(e26).filter((e) => e.cargo === 'SENADOR').map(senEleito), ...doUf(senadores).filter((s) => s.fim > '2027-12-31').map(senContinua)].sort(cmp), fonte: F.tse26 },
-        { titulo: 'Deputados federais', nota: posses.congresso.texto, pessoas: doUf(e26).filter((e) => e.cargo === 'DEPUTADO FEDERAL').map(pessoa).sort(cmp), fonte: F.tse26 },
+        ...(mesaNova ? [{ titulo: `Presidência ${casaDe}`, ...mesaNova }] : []),
+        virou ? { titulo: 'Senadores', pessoas: doUf(senadores).map(senHoje).sort(cmp), fonte: F.senado } : { titulo: 'Senadores', nota: posses.congresso.texto, pessoas: [...doUf(e26).filter((e) => e.cargo === 'SENADOR').map(senEleito), ...doUf(senadores).filter((s) => s.fim > '2027-12-31').map(senContinua)].sort(cmp), fonte: F.tse26 },
+        virou ? { titulo: 'Deputados federais', pessoas: doUf(deputados.map(depHoje)).sort(cmp), fonte: F.camara } : { titulo: 'Deputados federais', nota: posses.congresso.texto, pessoas: doUf(e26).filter((e) => e.cargo === 'DEPUTADO FEDERAL').map(pessoa).sort(cmp), fonte: F.tse26 },
         { titulo: depNome, nota: posseLocal.texto, pessoas: locais(e26), fonte: F.tse26 },
       ],
       judiciario: tribunal(tribunais.proximo[uf] ?? { ...tj, nota: `${tj.nota} A gestão atual continua em 2027.` }),
@@ -218,22 +229,25 @@ for (const { id, sigla: uf, nome, regiao } of estados) {
   const chefiaTj = (t) => doGrupo(t).map((p) => ({ ...p, cargo: 'Presidência do Tribunal de Justiça' }));
   dados.hoje.chefes = { executivo: doGrupo(g), legislativo: doGrupo(mesa), judiciario: chefiaTj(dados.hoje.judiciario[0]) };
   dados.proximo.chefes = {
-    executivo: doGrupo(dados.proximo.executivo[0]), legislativo: [aEscolher(`Presidência ${casaDe}`)], judiciario: chefiaTj(dados.proximo.judiciario[0]),
+    executivo: doGrupo(dados.proximo.executivo[0]), legislativo: mesaNova ? doGrupo(mesaNova) : [aEscolher(`Presidência ${casaDe}`)], judiciario: chefiaTj(dados.proximo.judiciario[0]),
   };
+  if (virou) dados.hoje = await congelado(uf);
   saida[uf] = dados;
   indice.push({ uf, nome, regiao: regiao.nome });
 }
 
+const doCongresso = [
+  mesaSenado,
+  mesaCamara,
+  { titulo: 'Senado Federal', pessoas: senadores.map(senHoje).sort(cmp), fonte: F.senado },
+  { titulo: 'Câmara dos Deputados', pessoas: deputados.map(depHoje).sort(cmp), fonte: F.camara },
+];
 const br = {
   uf: 'BR', nome: 'Brasil',
+  inicio: { executivo: posses.presidente.data, legislativo: posses.congresso.data, judiciario: posses.presidente.data },
   hoje: {
     executivo: fed.hoje.executivo.map(completarGrupo),
-    legislativo: [
-      mesaSenado,
-      mesaCamara,
-      { titulo: 'Senado Federal', pessoas: senadores.map(senHoje).sort(cmp), fonte: F.senado },
-      { titulo: 'Câmara dos Deputados', pessoas: deputados.map(depHoje).sort(cmp), fonte: F.camara },
-    ],
+    legislativo: doCongresso,
     judiciario: fed.judiciario.map(completarGrupo),
   },
   proximo: {
@@ -241,7 +255,7 @@ const br = {
       { titulo: 'Presidência da República', nota: posses.presidente.texto, pessoas: chapa(e26, 'BR', 'PRESIDENTE').map(pessoa), fonte: F.tse26 },
       ...fed.proximo.executivo.map(completarGrupo),
     ],
-    legislativo: [
+    legislativo: virou ? doCongresso : [
       { titulo: 'Senado Federal', nota: posses.congresso.texto, pessoas: [...e26.filter((e) => e.cargo === 'SENADOR').map(senEleito), ...senadores.filter((s) => s.fim > '2027-12-31').map(senContinua)].sort(cmp), fonte: F.tse26 },
       { titulo: 'Câmara dos Deputados', nota: posses.congresso.texto, pessoas: e26.filter((e) => e.cargo === 'DEPUTADO FEDERAL').map((e) => ({ ...pessoa(e), uf: e.uf })).sort(cmp), fonte: F.tse26 },
     ],
@@ -249,14 +263,16 @@ const br = {
   },
 };
 const stf = doGrupo(br.hoje.judiciario[0]).map((p) => ({ ...p, cargo: 'Presidente do Supremo Tribunal Federal' }));
+const chefiaCongresso = [[mesaSenado, 'Presidente do Senado Federal'], [mesaCamara, 'Presidente da Câmara dos Deputados']].flatMap(([m, cargo]) => (m.pessoas.length ? doGrupo(m).map((p) => ({ ...p, cargo })) : [aEscolher(cargo.replace('Presidente', 'Presidência'))]));
 br.hoje.chefes = {
   executivo: doGrupo(br.hoje.executivo[0]),
-  legislativo: [[mesaSenado, 'Presidente do Senado Federal'], [mesaCamara, 'Presidente da Câmara dos Deputados']].flatMap(([m, cargo]) => doGrupo(m).map((p) => ({ ...p, cargo }))),
+  legislativo: chefiaCongresso,
   judiciario: stf,
 };
 br.proximo.chefes = {
-  executivo: doGrupo(br.proximo.executivo[0]), legislativo: [aEscolher('Presidência do Senado Federal'), aEscolher('Presidência da Câmara dos Deputados')], judiciario: stf,
+  executivo: doGrupo(br.proximo.executivo[0]), legislativo: virou ? chefiaCongresso : [aEscolher('Presidência do Senado Federal'), aEscolher('Presidência da Câmara dos Deputados')], judiciario: stf,
 };
+if (virou) br.hoje = await congelado('BR');
 saida.BR = br;
 
 const { baixadas, falhas } = await baixarFotos(pedidos);

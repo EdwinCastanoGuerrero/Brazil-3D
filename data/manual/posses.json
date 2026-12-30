@@ -5,26 +5,33 @@
     "consulta": "2026-12-29"
   },
   "presidente": {
-    "texto": "Posse em 05/01/2027 (Emenda Constitucional 111/2021)."
+    "texto": "Posse em 05/01/2027 (Emenda Constitucional 111/2021).",
+    "data": "2027-01-05"
   },
   "governador": {
-    "texto": "Posse em 06/01/2027 (Emenda Constitucional 111/2021)."
+    "texto": "Posse em 06/01/2027 (Emenda Constitucional 111/2021).",
+    "data": "2027-01-06"
   },
   "congresso": {
-    "texto": "Posse em 01/02/2027."
+    "texto": "Posse em 01/02/2027.",
+    "data": "2027-02-01"
   },
   "assembleias": {
     "padrao": {
-      "texto": "Posse em 01/02/2027."
+      "texto": "Posse em 01/02/2027.",
+      "data": "2027-02-01"
     },
     "DF": {
-      "texto": "Posse em 06/01/2027."
+      "texto": "Posse em 06/01/2027.",
+      "data": "2027-01-06"
     },
     "RR": {
-      "texto": "Posse em 05/01/2027."
+      "texto": "Posse em 05/01/2027.",
+      "data": "2027-01-05"
     },
     "RS": {
-      "texto": "Posse em 31/01/2027."
+      "texto": "Posse em 31/01/2027.",
+      "data": "2027-01-31"
     }
   }
 }
