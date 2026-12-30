@@ -1,8 +1,10 @@
 # Brasil em 3D
 
+**Acesse o site: https://edwincastanoguerrero.github.io/Brazil-3D/**
+
 Mapa 3D do Brasil para estudo. Ao clicar em um estado, o site mostra quem ocupa o Executivo, o Legislativo e o Judiciário, com foto e cargo. Feito com Three.js, GSAP e um modelo GLTF (`public/models/brasil.glb`).
 
-## Abrir
+## Abrir no computador
 
 ```powershell
 npm install
@@ -10,6 +12,14 @@ npm run dev
 ```
 
 Depois abra http://127.0.0.1:5173. Para gerar a versão de publicação, use `npm run build` (sai em `dist/`).
+
+## Publicar
+
+```powershell
+npm run publicar
+```
+
+O comando gera o site e envia o resultado para o branch `gh-pages`, que o GitHub Pages publica. Enviar mudanças só para a `main` não atualiza o site.
 
 ## Atualizar os dados
 

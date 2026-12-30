@@ -8,7 +8,8 @@
     "build": "vite build",
     "preview": "vite preview",
     "modelo": "node scripts/gerar-modelo.mjs",
-    "dados": "node scripts/atualizar-dados.mjs"
+    "dados": "node scripts/atualizar-dados.mjs",
+    "publicar": "node scripts/publicar.mjs"
   },
   "dependencies": {
     "@fontsource/alegreya": "^6.0.1",
