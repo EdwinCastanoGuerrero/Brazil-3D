@@ -1,0 +1,415 @@
+{
+  "_leia": "Governo federal e tribunais superiores. Ao trocar um nome, atualize a fonte e a data de consulta.",
+  "hoje": {
+    "executivo": [
+      {
+        "titulo": "Presidência da República",
+        "pessoas": [
+          {
+            "nome": "Lula",
+            "completo": "Luiz Inácio Lula da Silva",
+            "cargo": "Presidente da República",
+            "partido": "PT"
+          },
+          {
+            "nome": "Geraldo Alckmin",
+            "cargo": "Vice-presidente da República",
+            "partido": "PSB"
+          }
+        ],
+        "fonte": {
+          "nome": "TSE, candidatos eleitos em 2022",
+          "url": "https://dadosabertos.tse.jus.br/dataset/candidatos-2022",
+          "consulta": "2026-12-29"
+        }
+      },
+      {
+        "titulo": "Ministérios",
+        "nota": "Titulares no fim do mandato 2023-2026.",
+        "pessoas": [
+          {
+            "nome": "Jorge Messias",
+            "cargo": "Advocacia-Geral da União",
+            "url": "https://www.gov.br/agu/pt-br"
+          },
+          {
+            "nome": "Miriam Belchior",
+            "cargo": "Casa Civil",
+            "url": "https://www.gov.br/casacivil/pt-br"
+          },
+          {
+            "nome": "Vinícius Marques de Carvalho",
+            "cargo": "Controladoria-Geral da União",
+            "url": "https://www.gov.br/cgu/pt-br"
+          },
+          {
+            "nome": "Marcos Antonio Amaro dos Santos",
+            "cargo": "Gabinete de Segurança Institucional",
+            "url": "https://www.gov.br/gsi/pt-br"
+          },
+          {
+            "nome": "Sidônio Palmeira",
+            "cargo": "Secretaria de Comunicação Social",
+            "url": "https://www.gov.br/secom/pt-br"
+          },
+          {
+            "nome": "José Guimarães",
+            "cargo": "Secretaria de Relações Institucionais",
+            "url": "https://www.gov.br/sri/pt-br"
+          },
+          {
+            "nome": "Guilherme Boulos",
+            "cargo": "Secretaria-Geral da Presidência",
+            "url": "https://www.gov.br/secretariageral/pt-br"
+          },
+          {
+            "nome": "André de Paula",
+            "cargo": "Agricultura e Pecuária",
+            "url": "https://www.gov.br/agricultura/pt-br"
+          },
+          {
+            "nome": "Vladimir Lima",
+            "cargo": "Cidades",
+            "url": "https://www.gov.br/cidades/pt-br"
+          },
+          {
+            "nome": "Luciana Santos",
+            "cargo": "Ciência, Tecnologia e Inovação",
+            "url": "https://www.gov.br/mcti/pt-br"
+          },
+          {
+            "nome": "Frederico de Siqueira Filho",
+            "cargo": "Comunicações",
+            "url": "https://www.gov.br/mcom/pt-br"
+          },
+          {
+            "nome": "Margareth Menezes",
+            "cargo": "Cultura",
+            "url": "https://www.gov.br/cultura/pt-br"
+          },
+          {
+            "nome": "José Múcio Monteiro",
+            "cargo": "Defesa",
+            "url": "https://www.gov.br/defesa/pt-br"
+          },
+          {
+            "nome": "Fernanda Machiaveli",
+            "cargo": "Desenvolvimento Agrário e Agricultura Familiar",
+            "url": "https://www.gov.br/mda/pt-br"
+          },
+          {
+            "nome": "Wellington Dias",
+            "cargo": "Desenvolvimento e Assistência Social, Família e Combate à Fome",
+            "url": "https://www.gov.br/mds/pt-br"
+          },
+          {
+            "nome": "Márcio Elias Rosa",
+            "cargo": "Desenvolvimento, Indústria, Comércio e Serviços",
+            "url": "https://www.gov.br/mdic/pt-br"
+          },
+          {
+            "nome": "Janine Mello",
+            "cargo": "Direitos Humanos e Cidadania",
+            "url": "https://www.gov.br/mdh/pt-br"
+          },
+          {
+            "nome": "Leonardo Barchini",
+            "cargo": "Educação",
+            "url": "https://www.gov.br/mec/pt-br"
+          },
+          {
+            "nome": "Paulo Henrique Pereira",
+            "cargo": "Empreendedorismo, Microempresa e Empresa de Pequeno Porte",
+            "url": "https://www.gov.br/memp/pt-br"
+          },
+          {
+            "nome": "Paulo Henrique Cordeiro",
+            "cargo": "Esporte",
+            "url": "https://www.gov.br/esporte/pt-br"
+          },
+          {
+            "nome": "Dario Durigan",
+            "cargo": "Fazenda",
+            "url": "https://www.gov.br/fazenda/pt-br"
+          },
+          {
+            "nome": "Esther Dweck",
+            "cargo": "Gestão e Inovação em Serviços Públicos",
+            "url": "https://www.gov.br/gestao/pt-br"
+          },
+          {
+            "nome": "Rachel Barros",
+            "cargo": "Igualdade Racial",
+            "url": "https://www.gov.br/igualdaderacial/pt-br"
+          },
+          {
+            "nome": "Waldez Góes",
+            "cargo": "Integração e Desenvolvimento Regional",
+            "url": "https://www.gov.br/mdr/pt-br"
+          },
+          {
+            "nome": "Wellington César Lima e Silva",
+            "cargo": "Justiça e Segurança Pública",
+            "url": "https://www.gov.br/mj/pt-br"
+          },
+          {
+            "nome": "João Paulo Capobianco",
+            "cargo": "Meio Ambiente e Mudança do Clima",
+            "url": "https://www.gov.br/mma/pt-br"
+          },
+          {
+            "nome": "Alexandre Silveira",
+            "cargo": "Minas e Energia",
+            "url": "https://www.gov.br/mme/pt-br"
+          },
+          {
+            "nome": "Márcia Lopes",
+            "cargo": "Mulheres",
+            "url": "https://www.gov.br/mulheres/pt-br"
+          },
+          {
+            "nome": "Rivetla Edipo",
+            "cargo": "Pesca e Aquicultura",
+            "url": "https://www.gov.br/mpa/pt-br"
+          },
+          {
+            "nome": "Bruno Moretti",
+            "cargo": "Planejamento e Orçamento",
+            "url": "https://www.gov.br/planejamento/pt-br"
+          },
+          {
+            "nome": "Tomé Franca",
+            "cargo": "Portos e Aeroportos",
+            "url": "https://www.gov.br/portos-e-aeroportos/pt-br"
+          },
+          {
+            "nome": "Eloy Terena",
+            "cargo": "Povos Indígenas",
+            "url": "https://www.gov.br/povosindigenas/pt-br"
+          },
+          {
+            "nome": "Wolney Queiroz",
+            "cargo": "Previdência Social",
+            "url": "https://www.gov.br/previdencia/pt-br"
+          },
+          {
+            "nome": "Mauro Vieira",
+            "cargo": "Relações Exteriores",
+            "url": "https://www.gov.br/mre/pt-br"
+          },
+          {
+            "nome": "Alexandre Padilha",
+            "cargo": "Saúde",
+            "url": "https://www.gov.br/saude/pt-br"
+          },
+          {
+            "nome": "Luiz Marinho",
+            "cargo": "Trabalho e Emprego",
+            "url": "https://www.gov.br/trabalho-e-emprego/pt-br"
+          },
+          {
+            "nome": "George Santoro",
+            "cargo": "Transportes",
+            "url": "https://www.gov.br/transportes/pt-br"
+          },
+          {
+            "nome": "Gustavo Feliciano",
+            "cargo": "Turismo",
+            "url": "https://www.gov.br/turismo/pt-br"
+          }
+        ],
+        "fonte": {
+          "nome": "Membros do gabinete (Wikipédia), conferida com sites dos ministérios e notícias de dezembro de 2026",
+          "url": "https://pt.wikipedia.org/wiki/Lista_de_membros_do_gabinete_de_Lula_(2023%E2%80%93presente)",
+          "consulta": "2026-12-29"
+        }
+      }
+    ]
+  },
+  "proximo": {
+    "executivo": [
+      {
+        "titulo": "Ministérios já anunciados",
+        "nota": "Lista parcial, anunciada até 23/12/2026. Outros nomes são esperados até 01/01/2027.",
+        "pessoas": [
+          {
+            "nome": "Jorge Messias",
+            "cargo": "Advocacia-Geral da União"
+          },
+          {
+            "nome": "Camilo Santana",
+            "cargo": "Casa Civil"
+          },
+          {
+            "nome": "Vinicius Carvalho",
+            "cargo": "Controladoria-Geral da União"
+          },
+          {
+            "nome": "Reginaldo Lopes",
+            "cargo": "Secretaria de Comunicação Social"
+          },
+          {
+            "nome": "Miriam Belchior",
+            "cargo": "Secretaria de Projetos Estratégicos para o Desenvolvimento e Soberania"
+          },
+          {
+            "nome": "Guilherme Boulos",
+            "cargo": "Secretaria-Geral da Presidência"
+          },
+          {
+            "nome": "Margareth Menezes",
+            "cargo": "Cultura"
+          },
+          {
+            "nome": "Márcio Elias Rosa",
+            "cargo": "Defesa"
+          },
+          {
+            "nome": "Gleisi Hoffmann",
+            "cargo": "Desenvolvimento e Assistência Social, Família e Combate à Fome"
+          },
+          {
+            "nome": "Benedita da Silva",
+            "cargo": "Direitos e Proteção à Pessoa Idosa"
+          },
+          {
+            "nome": "Luiz Carlos Trabuco",
+            "cargo": "Fazenda"
+          },
+          {
+            "nome": "Esther Dweck",
+            "cargo": "Gestão e Inovação em Serviços Públicos"
+          },
+          {
+            "nome": "Jack Rocha",
+            "cargo": "Igualdade Racial"
+          },
+          {
+            "nome": "Rui Costa",
+            "cargo": "Minas e Energia",
+            "tse": "2026/50002536321"
+          },
+          {
+            "nome": "Audo Araújo Faleiro",
+            "cargo": "Relações Exteriores"
+          },
+          {
+            "nome": "Alexandre Padilha",
+            "cargo": "Saúde"
+          },
+          {
+            "nome": "Geraldo Alckmin",
+            "cargo": "Segurança Pública"
+          },
+          {
+            "nome": "Luiz Marinho",
+            "cargo": "Trabalho e Emprego"
+          }
+        ],
+        "fonte": {
+          "nome": "Agência Gov",
+          "url": "https://agenciagov.ebc.com.br/noticias/202612/lula-confirma-rui-costa-como-ministro-de-minas-e-energia",
+          "consulta": "2026-12-29"
+        }
+      },
+      {
+        "titulo": "Anunciados em 26/12/2026",
+        "pessoas": [
+          {
+            "nome": "Gilberto Kassab",
+            "cargo": "Cidades"
+          },
+          {
+            "nome": "Fátima Bezerra",
+            "cargo": "Mulheres"
+          }
+        ],
+        "fonte": {
+          "nome": "Imirante",
+          "url": "https://m.imirante.com/noticias/brasil/2026/12/28/ipolitica-lula-anunciou-20-ministros-veja-lista",
+          "consulta": "2026-12-29"
+        }
+      }
+    ]
+  },
+  "judiciario": [
+    {
+      "titulo": "Supremo Tribunal Federal",
+      "nota": "O tribunal tem 11 cadeiras; a página oficial lista 10 ministros. A vaga aberta com a aposentadoria de Luís Roberto Barroso segue sem titular.",
+      "pessoas": [
+        {
+          "nome": "Edson Fachin",
+          "cargo": "Presidente do STF"
+        },
+        {
+          "nome": "Alexandre de Moraes",
+          "cargo": "Vice-presidente do STF"
+        },
+        {
+          "nome": "Gilmar Mendes",
+          "cargo": "Ministro do STF, decano"
+        },
+        {
+          "nome": "Cármen Lúcia",
+          "cargo": "Ministra do STF"
+        },
+        {
+          "nome": "Dias Toffoli",
+          "cargo": "Ministro do STF"
+        },
+        {
+          "nome": "Luiz Fux",
+          "cargo": "Ministro do STF"
+        },
+        {
+          "nome": "Nunes Marques",
+          "cargo": "Ministro do STF"
+        },
+        {
+          "nome": "André Mendonça",
+          "cargo": "Ministro do STF"
+        },
+        {
+          "nome": "Cristiano Zanin",
+          "cargo": "Ministro do STF"
+        },
+        {
+          "nome": "Flávio Dino",
+          "cargo": "Ministro do STF"
+        }
+      ],
+      "fonte": {
+        "nome": "STF, composição atual",
+        "url": "https://cms.stf.jus.br/post-sobreostf/composicao-atual/",
+        "consulta": "2026-12-29"
+      }
+    },
+    {
+      "titulo": "Presidência dos tribunais superiores",
+      "nota": "Situação em setembro de 2026.",
+      "pessoas": [
+        {
+          "nome": "Luis Felipe Salomão",
+          "cargo": "Presidência do Superior Tribunal de Justiça"
+        },
+        {
+          "nome": "Nunes Marques",
+          "cargo": "Presidência do Tribunal Superior Eleitoral"
+        },
+        {
+          "nome": "Luiz Philippe Vieira de Mello Filho",
+          "cargo": "Presidência do Tribunal Superior do Trabalho"
+        },
+        {
+          "nome": "Maria Elizabeth Rocha",
+          "cargo": "Presidência do Superior Tribunal Militar"
+        }
+      ],
+      "fonte": {
+        "nome": "Anajustra Federal",
+        "url": "https://anajustrafederal.org.br/noticias/nos-tribunais/2026/09/presidentes-do-stf-e-dos-tribunais-superiores-se-reunem",
+        "consulta": "2026-12-29"
+      }
+    }
+  ]
+}

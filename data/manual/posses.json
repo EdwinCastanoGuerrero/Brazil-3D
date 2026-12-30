@@ -1,0 +1,30 @@
+{
+  "_fontes": {
+    "executivo": "https://planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc111.htm",
+    "assembleias": "https://diariopcd.com.br/deputados-estaduais-eleitos-em-2026-nao-tomarao-posse-todos-no-mesmo-dia-veja-as-datas-nos-26-estados-e-no-df/",
+    "consulta": "2026-12-29"
+  },
+  "presidente": {
+    "texto": "Posse em 05/01/2027 (Emenda Constitucional 111/2021)."
+  },
+  "governador": {
+    "texto": "Posse em 06/01/2027 (Emenda Constitucional 111/2021)."
+  },
+  "congresso": {
+    "texto": "Posse em 01/02/2027."
+  },
+  "assembleias": {
+    "padrao": {
+      "texto": "Posse em 01/02/2027."
+    },
+    "DF": {
+      "texto": "Posse em 06/01/2027."
+    },
+    "RR": {
+      "texto": "Posse em 05/01/2027."
+    },
+    "RS": {
+      "texto": "Posse em 31/01/2027."
+    }
+  }
+}

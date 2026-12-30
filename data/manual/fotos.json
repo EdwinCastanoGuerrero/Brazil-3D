@@ -1,0 +1,567 @@
+{
+  "_leia": "Fotos de quem não vem do TSE, da Câmara ou do Senado. corte = [centro x, centro y, largura], em frações da imagem. Ao trocar uma pessoa, troque também a foto e o crédito.",
+  "pessoas": {
+    "Lula": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Foto_oficial_de_Luiz_In%C3%A1cio_Lula_da_Silva_%28ombros%29_denoise.jpg/330px-Foto_oficial_de_Luiz_In%C3%A1cio_Lula_da_Silva_%28ombros%29_denoise.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credito": "Ricardo Stuckert/PR (CC BY 2.0)",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Foto_oficial_de_Luiz_In%C3%A1cio_Lula_da_Silva_(ombros)_denoise.jpg"
+    },
+    "Geraldo Alckmin": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/08.08.2026_-_FOTOS_OFICIAIS_-_55450293534.jpg/330px-08.08.2026_-_FOTOS_OFICIAIS_-_55450293534.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credito": "Ricardo Stuckert (CC BY-SA 4.0)",
+      "pagina": "https://commons.wikimedia.org/wiki/File:08.08.2026_-_FOTOS_OFICIAIS_-_55450293534.jpg"
+    },
+    "Margareth Menezes": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/01.01.2023_-_Posse_de_Margareth_Menezes%2C_Ministra_de_Estado_da_Cultura_%2852623993649%29_%28cropped%29.jpg/330px-01.01.2023_-_Posse_de_Margareth_Menezes%2C_Ministra_de_Estado_da_Cultura_%2852623993649%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credito": "Palácio do Planalto from Brasilia, Brasil (CC BY 2.0)",
+      "pagina": "https://commons.wikimedia.org/wiki/File:01.01.2023_-_Posse_de_Margareth_Menezes,_Ministra_de_Estado_da_Cultura_(52623993649)_(cropped).jpg"
+    },
+    "André de Paula": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/01.01.2023_-_Posse_de_Andr%C3%A9_de_Paula%2C_Ministro_de_Estado_da_Pesca_e_Aquicultura_%2852625774842%29_%28cropped%29.jpg/330px-01.01.2023_-_Posse_de_Andr%C3%A9_de_Paula%2C_Ministro_de_Estado_da_Pesca_e_Aquicultura_%2852625774842%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credito": "Palácio do Planalto from Brasilia, Brasil (CC BY 2.0)",
+      "pagina": "https://commons.wikimedia.org/wiki/File:01.01.2023_-_Posse_de_Andr%C3%A9_de_Paula,_Ministro_de_Estado_da_Pesca_e_Aquicultura_(52625774842)_(cropped).jpg"
+    },
+    "José Múcio Monteiro": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Foto_Oficial_do_Senhor_Ministro_da_Defesa_Jos%C3%A9_M%C3%BAcio_Monteiro_Filho_%2852624967260%29.jpg/330px-Foto_Oficial_do_Senhor_Ministro_da_Defesa_Jos%C3%A9_M%C3%BAcio_Monteiro_Filho_%2852624967260%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credito": "Ministério da Defesa (CC BY 2.0)",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Foto_Oficial_do_Senhor_Ministro_da_Defesa_Jos%C3%A9_M%C3%BAcio_Monteiro_Filho_(52624967260).jpg"
+    },
+    "Wellington Dias": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Senadores_da_57%C2%AA_Legislatura_%2852689032501%29.jpg/330px-Senadores_da_57%C2%AA_Legislatura_%2852689032501%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credito": "Agência Senado from Brasilia, Brazil (CC BY 2.0)",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Senadores_da_57%C2%AA_Legislatura_(52689032501).jpg"
+    },
+    "Waldez Góes": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/2023_-_Reuni%C3%A3o_com_o_Ministro_Waldez_G%C3%B3es_-_MDR_%28cropped%29.jpg/330px-2023_-_Reuni%C3%A3o_com_o_Ministro_Waldez_G%C3%B3es_-_MDR_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credito": "Ministério da Ciência, Tecnologia e Inovação (CC BY 2.0)",
+      "pagina": "https://commons.wikimedia.org/wiki/File:2023_-_Reuni%C3%A3o_com_o_Ministro_Waldez_G%C3%B3es_-_MDR_(cropped).jpg"
+    },
+    "Wolney Queiroz": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/02.05.2025_-_Nomea%C3%A7%C3%A3o_e_posse_de_Wolney_Queiroz_Maciel_como_Ministro_de_Estado_da_Previd%C3%AAncia_Social_%2854492443226%29_%28cropped%29.jpg/330px-02.05.2025_-_Nomea%C3%A7%C3%A3o_e_posse_de_Wolney_Queiroz_Maciel_como_Ministro_de_Estado_da_Previd%C3%AAncia_Social_%2854492443226%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credito": "Lula Oficial (CC BY-SA 2.0)",
+      "pagina": "https://commons.wikimedia.org/wiki/File:02.05.2025_-_Nomea%C3%A7%C3%A3o_e_posse_de_Wolney_Queiroz_Maciel_como_Ministro_de_Estado_da_Previd%C3%AAncia_Social_(54492443226)_(cropped).jpg"
+    },
+    "Luciana Santos": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/2023_-_CERIM%C3%94NIA_DE_TRANSMISS%C3%83O_DO_CARGO_DE_MINISTRO_DE_ESTADO_DA_CI%C3%8ANCIA%2C_TECNOLOGIA_E_INOVA%C3%87%C3%83O_-_52602647182.jpg/330px-2023_-_CERIM%C3%94NIA_DE_TRANSMISS%C3%83O_DO_CARGO_DE_MINISTRO_DE_ESTADO_DA_CI%C3%8ANCIA%2C_TECNOLOGIA_E_INOVA%C3%87%C3%83O_-_52602647182.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credito": "Ministério da Ciência, Tecnologia e Inovações (CC BY 2.0)",
+      "pagina": "https://commons.wikimedia.org/wiki/File:2023_-_CERIM%C3%94NIA_DE_TRANSMISS%C3%83O_DO_CARGO_DE_MINISTRO_DE_ESTADO_DA_CI%C3%8ANCIA,_TECNOLOGIA_E_INOVA%C3%87%C3%83O_-_52602647182.jpg"
+    },
+    "Luiz Marinho": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/01.01.2023_-_Posse_de_Luiz_Marinho%2C_Ministro_de_Estado_do_Trabalho_%2852626603644%29_%28cropped%29.jpg/330px-01.01.2023_-_Posse_de_Luiz_Marinho%2C_Ministro_de_Estado_do_Trabalho_%2852626603644%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credito": "Palácio do Planalto from Brasilia, Brasil (CC BY-SA 2.0)",
+      "pagina": "https://commons.wikimedia.org/wiki/File:01.01.2023_-_Posse_de_Luiz_Marinho,_Ministro_de_Estado_do_Trabalho_(52626603644)_(cropped).jpg"
+    },
+    "Alexandre Padilha": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/01.01.2023_-_Posse_de_Alexandre_Padilha%2C_Ministro_de_Estado_de_Rela%C3%A7%C3%B5es_Institucionais_%2852625761867%29_%28cropped%29.jpg/330px-01.01.2023_-_Posse_de_Alexandre_Padilha%2C_Ministro_de_Estado_de_Rela%C3%A7%C3%B5es_Institucionais_%2852625761867%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credito": "Palácio do Planalto from Brasilia, Brasil (CC BY-SA 2.0)",
+      "pagina": "https://commons.wikimedia.org/wiki/File:01.01.2023_-_Posse_de_Alexandre_Padilha,_Ministro_de_Estado_de_Rela%C3%A7%C3%B5es_Institucionais_(52625761867)_(cropped).jpg"
+    },
+    "Márcia Lopes": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/05.05.2025_-_M%C3%A1rcia_Helena_Carvalho_Lopes_assina_termo_de_posse_como_Ministra_de_Estado_das_Mulheres_%2854497969047%29_%28cropped%29.jpg/330px-05.05.2025_-_M%C3%A1rcia_Helena_Carvalho_Lopes_assina_termo_de_posse_como_Ministra_de_Estado_das_Mulheres_%2854497969047%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credito": "Lula Oficial (CC BY-SA 2.0)",
+      "pagina": "https://commons.wikimedia.org/wiki/File:05.05.2025_-_M%C3%A1rcia_Helena_Carvalho_Lopes_assina_termo_de_posse_como_Ministra_de_Estado_das_Mulheres_(54497969047)_(cropped).jpg"
+    },
+    "Alexandre Silveira": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Fotos_Oficiais_dos_Senadores_da_56%C2%AA_Legislatura_-_Alexandre_Silveira_%2852261299526%29.jpg/330px-Fotos_Oficiais_dos_Senadores_da_56%C2%AA_Legislatura_-_Alexandre_Silveira_%2852261299526%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credito": "Agência Senado from Brasilia, Brazil (CC BY 2.0)",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Fotos_Oficiais_dos_Senadores_da_56%C2%AA_Legislatura_-_Alexandre_Silveira_(52261299526).jpg"
+    },
+    "Miriam Belchior": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Miriam_Belchior.jpg/330px-Miriam_Belchior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credito": "Casa Civil/Governo do Brasil (CC BY 3.0)",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Miriam_Belchior.jpg"
+    },
+    "João Paulo Capobianco": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/CRA_-_Comiss%C3%A3o_de_Agricultura_e_Reforma_Agr%C3%A1ria_-_54976306073.jpg/330px-CRA_-_Comiss%C3%A3o_de_Agricultura_e_Reforma_Agr%C3%A1ria_-_54976306073.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credito": "Senado Federal (CC BY-SA 4.0)",
+      "pagina": "https://commons.wikimedia.org/wiki/File:CRA_-_Comiss%C3%A3o_de_Agricultura_e_Reforma_Agr%C3%A1ria_-_54976306073.jpg",
+      "corte": [
+        0.45,
+        0.36,
+        0.3
+      ]
+    },
+    "Mauro Vieira": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/10_04_2023_-_Embaixador_Mauro_Vieira%2C_Ministro_das_Rela%C3%A7%C3%B5es_Exteriores_%2852807990364%29_%28cropped%29.jpg/330px-10_04_2023_-_Embaixador_Mauro_Vieira%2C_Ministro_das_Rela%C3%A7%C3%B5es_Exteriores_%2852807990364%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credito": "Ministério da Ciência, Tecnologia e Inovação from Brasília - DF, Brasil (CC BY 2.0)",
+      "pagina": "https://commons.wikimedia.org/wiki/File:10_04_2023_-_Embaixador_Mauro_Vieira,_Ministro_das_Rela%C3%A7%C3%B5es_Exteriores_(52807990364)_(cropped).jpg"
+    },
+    "Guilherme Boulos": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/29.10.2025_%E2%80%93_Cerim%C3%B4nia_de_posse_de_Guilherme_Boulos_no_cargo_de_Ministro_da_Secretaria-Geral_da_Presid%C3%AAncia_da_Rep%C3%BAblica_%2854889289345%29_%28cropped%29.jpg/330px-29.10.2025_%E2%80%93_Cerim%C3%B4nia_de_posse_de_Guilherme_Boulos_no_cargo_de_Ministro_da_Secretaria-Geral_da_Presid%C3%AAncia_da_Rep%C3%BAblica_%2854889289345%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credito": "Lula Oficial (CC BY-SA 4.0)",
+      "pagina": "https://commons.wikimedia.org/wiki/File:29.10.2025_%E2%80%93_Cerim%C3%B4nia_de_posse_de_Guilherme_Boulos_no_cargo_de_Ministro_da_Secretaria-Geral_da_Presid%C3%AAncia_da_Rep%C3%BAblica_(54889289345)_(cropped).jpg"
+    },
+    "Wellington César Lima e Silva": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Wellington_C%C3%A9sar_Lima_e_Silva_%283x4%29.jpg/330px-Wellington_C%C3%A9sar_Lima_e_Silva_%283x4%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credito": "Valter Campanato/Agência Brasil (CC BY 2.0)",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Wellington_C%C3%A9sar_Lima_e_Silva_(3x4).jpg"
+    },
+    "Marcos Antonio Amaro dos Santos": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/04.05.2023_-_Posse_do_Ministro_do_Gabinete_de_Seguran%C3%A7a_Institucional%2C_General_Marcos_Amaro_%2852869271052%29_%28cropped%29.jpg/330px-04.05.2023_-_Posse_do_Ministro_do_Gabinete_de_Seguran%C3%A7a_Institucional%2C_General_Marcos_Amaro_%2852869271052%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credito": "Palácio do Planalto from Brasilia, Brasil (CC BY 2.0)",
+      "pagina": "https://commons.wikimedia.org/wiki/File:04.05.2023_-_Posse_do_Ministro_do_Gabinete_de_Seguran%C3%A7a_Institucional,_General_Marcos_Amaro_(52869271052)_(cropped).jpg"
+    },
+    "Márcio Elias Rosa": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/M%C3%A1rcio_Fernando_Elias_Rosa.jpg/330px-M%C3%A1rcio_Fernando_Elias_Rosa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credito": "José Francisco Pacóla (CC BY-SA 4.0)",
+      "pagina": "https://commons.wikimedia.org/wiki/File:M%C3%A1rcio_Fernando_Elias_Rosa.jpg"
+    },
+    "Eloy Terena": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Bras%C3%ADlia_DF%2C_18_04_2023_-_Segundo_dia_do_Simp%C3%B3sio_Internacional_Povos_Ind%C3%ADgenas_Natureza_e_Justi%C3%A7a%2C_no_Audit%C3%B3rio_do_Superior_Tribunal_de_Justi%C3%A7a_%2852827882806%29.jpg/330px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credito": "Superior Tribunal de Justiça STJ from Brasil (CC BY 2.0)",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Bras%C3%ADlia_DF,_18_04_2023_-_Segundo_dia_do_Simp%C3%B3sio_Internacional_Povos_Ind%C3%ADgenas_Natureza_e_Justi%C3%A7a,_no_Audit%C3%B3rio_do_Superior_Tribunal_de_Justi%C3%A7a_(52827882806).jpg",
+      "corte": [
+        0.5,
+        0.5,
+        0.32
+      ]
+    },
+    "Jorge Messias": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Jorge_Messias_-_CCJ_-_Comiss%C3%A3o_de_Constitui%C3%A7%C3%A3o%2C_Justi%C3%A7a_e_Cidadania_-_55239002980_%28cropped%29.jpg/330px-Jorge_Messias_-_CCJ_-_Comiss%C3%A3o_de_Constitui%C3%A7%C3%A3o%2C_Justi%C3%A7a_e_Cidadania_-_55239002980_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credito": "Agência Senado (CC BY-SA 4.0)",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Jorge_Messias_-_CCJ_-_Comiss%C3%A3o_de_Constitui%C3%A7%C3%A3o,_Justi%C3%A7a_e_Cidadania_-_55239002980_(cropped).jpg"
+    },
+    "Esther Dweck": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Reuni%C3%A3o_com_o_Ministro_de_Estado_do_Turismo%2C_Celso_Sabino._%2854445010299%29_%28cropped%29.jpg/330px-Reuni%C3%A3o_com_o_Ministro_de_Estado_do_Turismo%2C_Celso_Sabino._%2854445010299%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credito": "Ministério da Gestão e da Inovação (CC BY-SA 2.0)",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Reuni%C3%A3o_com_o_Ministro_de_Estado_do_Turismo,_Celso_Sabino._(54445010299)_(cropped).jpg"
+    },
+    "Vinicius Carvalho": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/02.01.2023_-_Posse_de_Vinicius_Marques_de_Carvalho%2C_Ministro_de_Estado_da_CGU_%2852626908178%29_%28cropped%29.jpg/330px-02.01.2023_-_Posse_de_Vinicius_Marques_de_Carvalho%2C_Ministro_de_Estado_da_CGU_%2852626908178%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credito": "Palácio do Planalto from Brasilia, Brasil (CC BY 2.0)",
+      "pagina": "https://commons.wikimedia.org/wiki/File:02.01.2023_-_Posse_de_Vinicius_Marques_de_Carvalho,_Ministro_de_Estado_da_CGU_(52626908178)_(cropped).jpg"
+    },
+    "Sidônio Palmeira": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/28.08.2024_-_Lan%C3%A7amento_do_livro_%E2%80%9CBrasil_da_Esperan%C3%A7a_-_O_Marketing_Nas_Elei%C3%A7%C3%B5es_Mais_Importantes_do_Pa%C3%ADs%E2%80%9D%2C_do_marqueteiro_Sid%C3%B4nio_Palmeira_%2853954931766%29_%28Sid%C3%B4nio_Palmeira%29.jpg/330px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credito": "Lula Oficial (CC BY-SA 2.0)",
+      "pagina": "https://commons.wikimedia.org/wiki/File:28.08.2024_-_Lan%C3%A7amento_do_livro_%E2%80%9CBrasil_da_Esperan%C3%A7a_-_O_Marketing_Nas_Elei%C3%A7%C3%B5es_Mais_Importantes_do_Pa%C3%ADs%E2%80%9D,_do_marqueteiro_Sid%C3%B4nio_Palmeira_(53954931766)_(Sid%C3%B4nio_Palmeira).jpg"
+    },
+    "Gustavo Feliciano": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Cerim%C3%B4nia_de_Transmiss%C3%A3o_de_cargo_e_de_posse_do_novo_Ministro_do_Turismo%2CGustavo_Feliciano._%2812%29.jpg/330px-Cerim%C3%B4nia_de_Transmiss%C3%A3o_de_cargo_e_de_posse_do_novo_Ministro_do_Turismo%2CGustavo_Feliciano._%2812%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credito": "Câmara dos Deputados / Marina Ramos (CC BY 3.0)",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Cerim%C3%B4nia_de_Transmiss%C3%A3o_de_cargo_e_de_posse_do_novo_Ministro_do_Turismo,Gustavo_Feliciano._(12).jpg",
+      "corte": [
+        0.44,
+        0.24,
+        0.45
+      ]
+    },
+    "Dario Durigan": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Dario_Durigan.jpg/330px-Dario_Durigan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credito": "Diogo Zacarias (domínio público)",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Dario_Durigan.jpg",
+      "corte": [
+        0.48,
+        0.38,
+        0.5
+      ]
+    },
+    "Leonardo Barchini": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Leonardo_Barchini.jpg/330px-Leonardo_Barchini.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credito": "Fábio Nakakura (CC BY 3.0)",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Leonardo_Barchini.jpg",
+      "corte": [
+        0.48,
+        0.38,
+        0.3
+      ]
+    },
+    "Rachel Barros": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/COP30_-_Rachel_Barros_04.jpg/330px-COP30_-_Rachel_Barros_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credito": "Xuthoria (CC BY-SA 4.0)",
+      "pagina": "https://commons.wikimedia.org/wiki/File:COP30_-_Rachel_Barros_04.jpg",
+      "corte": [
+        0.4,
+        0.38,
+        0.5
+      ]
+    },
+    "Fernanda Machiaveli": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Fernanda_Machiaveli.jpg/330px-Fernanda_Machiaveli.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credito": "BeatrizCalazansmda (CC0)",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Fernanda_Machiaveli.jpg",
+      "corte": [
+        0.47,
+        0.47,
+        0.3
+      ]
+    },
+    "Janine Mello": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Janine_Mello.jpg/330px-Janine_Mello.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credito": "Lula Oficial (CC BY-SA 2.0)",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Janine_Mello.jpg",
+      "corte": [
+        0.35,
+        0.33,
+        0.5
+      ]
+    },
+    "Vladimir Lima": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Vladimir_Lima_-_Ministro_das_Cidades.jpg/330px-Vladimir_Lima_-_Ministro_das_Cidades.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credito": "Marcelo Camargo/MCid (CC0)",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Vladimir_Lima_-_Ministro_das_Cidades.jpg",
+      "corte": [
+        0.43,
+        0.26,
+        0.4
+      ]
+    },
+    "Bruno Moretti": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Bruno_Moretti_na_Comiss%C3%A3o_Mista_de_Or%C3%A7amento_%28novembro_de_2026%29.jpg/330px-Bruno_Moretti_na_Comiss%C3%A3o_Mista_de_Or%C3%A7amento_%28novembro_de_2026%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credito": "Vinicius Loures / Câmara dos Deputados Fonte: Agência Câmara de Notícias (CC BY 3.0)",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Bruno_Moretti_na_Comiss%C3%A3o_Mista_de_Or%C3%A7amento_(novembro_de_2026).jpg",
+      "corte": [
+        0.43,
+        0.35,
+        0.4
+      ]
+    },
+    "Gilberto Kassab": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Governo_do_Estado_de_S%C3%A3o_Paulo_-_52600908378_%28cropped%29.jpg/330px-Governo_do_Estado_de_S%C3%A3o_Paulo_-_52600908378_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credito": "Governo do Estado de São Paulo (CC BY 2.0)",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Governo_do_Estado_de_S%C3%A3o_Paulo_-_52600908378_(cropped).jpg"
+    },
+    "Gilmar Mendes": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Gilmar_Mendes_2016.jpg/330px-Gilmar_Mendes_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credito": "Senado Federal (CC BY 2.0)",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Gilmar_Mendes_2016.jpg",
+      "corte": [
+        0.48,
+        0.36,
+        0.5
+      ]
+    },
+    "Cármen Lúcia": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/C%C3%A1rmen_L%C3%BAcia_em_outubro_de_2019.jpg/330px-C%C3%A1rmen_L%C3%BAcia_em_outubro_de_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credito": "Rosinei Coutinho (uso com atribuição)",
+      "pagina": "https://commons.wikimedia.org/wiki/File:C%C3%A1rmen_L%C3%BAcia_em_outubro_de_2019.jpg"
+    },
+    "Maria Elizabeth Rocha": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Posse_Maria_Elizabeth_Teixeira_Rocha_cropped.jpg/330px-Posse_Maria_Elizabeth_Teixeira_Rocha_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credito": "José Cruz/ABr (CC BY 3.0 br)",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Posse_Maria_Elizabeth_Teixeira_Rocha_cropped.jpg"
+    },
+    "Davi Alcolumbre": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Foto_Oficial_Davi_Alcolumbre.jpg/330px-Foto_Oficial_Davi_Alcolumbre.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credito": "Senado Federal (uso com atribuição)",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Foto_Oficial_Davi_Alcolumbre.jpg"
+    },
+    "Flávio Dino": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Fl%C3%A1vio_Dino_no_voto_da_A%C3%A7%C3%A3o_Penal_%28AP%29_2668_%28cropped%29.jpg/330px-Fl%C3%A1vio_Dino_no_voto_da_A%C3%A7%C3%A3o_Penal_%28AP%29_2668_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credito": "Gustavo Moreno/STF (uso com atribuição)",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Fl%C3%A1vio_Dino_no_voto_da_A%C3%A7%C3%A3o_Penal_(AP)_2668_(cropped).jpg"
+    },
+    "Dias Toffoli": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Dias_Toffoli_em_outubro_de_2019.jpg/330px-Dias_Toffoli_em_outubro_de_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credito": "Nelson Jr. (uso com atribuição)",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Dias_Toffoli_em_outubro_de_2019.jpg"
+    },
+    "Luis Felipe Salomão": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Ministro_Salomao.jpg/330px-Ministro_Salomao.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credito": "Dayse Borges (CC BY-SA 4.0)",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Ministro_Salomao.jpg",
+      "corte": [
+        0.5,
+        0.27,
+        0.55
+      ]
+    },
+    "Luiz Fux": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/19.12.2025_-_Luiz_Fux.jpg/330px-19.12.2025_-_Luiz_Fux.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credito": "Rosinei Coutinho/STF (domínio público)",
+      "pagina": "https://commons.wikimedia.org/wiki/File:19.12.2025_-_Luiz_Fux.jpg"
+    },
+    "Edson Fachin": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Edson_Fachin_%28cropped%29.jpg/330px-Edson_Fachin_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credito": "Antonio Cruz/Agência Brasil (CC BY 3.0 br)",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Edson_Fachin_(cropped).jpg"
+    },
+    "Fátima Bezerra": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/F%C3%A1tima_Bezerra%2C_2023.jpg/330px-F%C3%A1tima_Bezerra%2C_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credito": "Palácio do Planalto from Brasilia, Brasil (CC BY 2.0)",
+      "pagina": "https://commons.wikimedia.org/wiki/File:F%C3%A1tima_Bezerra,_2023.jpg"
+    },
+    "Hugo Motta": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Hugo_Motta_-_PEC_da_Seguran%C3%A7a_P%C3%BAblica_2025_%283x4%29.jpg/330px-Hugo_Motta_-_PEC_da_Seguran%C3%A7a_P%C3%BAblica_2025_%283x4%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credito": "Lula Oficial (CC BY-SA 2.0)",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Hugo_Motta_-_PEC_da_Seguran%C3%A7a_P%C3%BAblica_2025_(3x4).jpg"
+    },
+    "Camilo Santana": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Camilo_Santana_-_Retrato_oficial.jpg/330px-Camilo_Santana_-_Retrato_oficial.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credito": "Senado Federal / Agência Senado (uso com atribuição)",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Camilo_Santana_-_Retrato_oficial.jpg"
+    },
+    "Alexandre de Moraes": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Sess%C3%A3o_da_Primeira_Turma_do_STF_-_30062026_%28cropped_2%29.jpg/330px-Sess%C3%A3o_da_Primeira_Turma_do_STF_-_30062026_%28cropped_2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credito": "Supremo Tribunal Federal STF (domínio público)",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Sess%C3%A3o_da_Primeira_Turma_do_STF_-_30062026_(cropped_2).jpg",
+      "corte": [
+        0.44,
+        0.26,
+        0.38
+      ]
+    },
+    "Darci Piana": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/20250604_CR-FITCataratas_1420.jpg/330px-20250604_CR-FITCataratas_1420.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credito": "Cassiano Rosário (CC BY 4.0)",
+      "pagina": "https://commons.wikimedia.org/wiki/File:20250604_CR-FITCataratas_1420.jpg",
+      "corte": [
+        0.53,
+        0.3,
+        0.5
+      ]
+    },
+    "André Mendonça": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Ministro_Andr%C3%A9_Mendon%C3%A7a_em_outubro_de_2025_%283x4%29.jpg/330px-Ministro_Andr%C3%A9_Mendon%C3%A7a_em_outubro_de_2025_%283x4%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credito": "Rosinei Coutinho/STF (domínio público)",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Ministro_Andr%C3%A9_Mendon%C3%A7a_em_outubro_de_2025_(3x4).jpg"
+    },
+    "Cristiano Zanin": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/17.06.2026_-_Cristiano_Zanin_%28cropped%29.jpg/330px-17.06.2026_-_Cristiano_Zanin_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credito": "Rosinei Coutinho/STF (domínio público)",
+      "pagina": "https://commons.wikimedia.org/wiki/File:17.06.2026_-_Cristiano_Zanin_(cropped).jpg"
+    },
+    "Nunes Marques": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Nunes_Marques%2C_February_2025_%28cropped%29.jpg/330px-Nunes_Marques%2C_February_2025_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credito": "TSE - Tribunal Superior Eleitoral (domínio público)",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Nunes_Marques,_February_2025_(cropped).jpg"
+    },
+    "Marilisa Boehm": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Delegada_Marilisa_-_Marilisa_Boehm.png/330px-Delegada_Marilisa_-_Marilisa_Boehm.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credito": "assembleiasc - Assembleia Legislativa de Santa Catarina (CC BY-SA 3.0)",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Delegada_Marilisa_-_Marilisa_Boehm.png",
+      "corte": [
+        0.45,
+        0.42,
+        0.42
+      ]
+    },
+    "Vinícius Marques de Carvalho": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/02.01.2023_-_Posse_de_Vinicius_Marques_de_Carvalho%2C_Ministro_de_Estado_da_CGU_%2852626908178%29_%28cropped%29.jpg/330px-02.01.2023_-_Posse_de_Vinicius_Marques_de_Carvalho%2C_Ministro_de_Estado_da_CGU_%2852626908178%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "credito": "Palácio do Planalto from Brasilia, Brasil (CC BY 2.0)",
+      "pagina": "https://commons.wikimedia.org/wiki/File:02.01.2023_-_Posse_de_Vinicius_Marques_de_Carvalho,_Ministro_de_Estado_da_CGU_(52626908178)_(cropped).jpg"
+    },
+    "José Guimarães": {
+      "url": "https://www.camara.leg.br/internet/deputado/bandep/141470.jpg",
+      "credito": "Câmara dos Deputados",
+      "pagina": "https://www.camara.leg.br/deputados/141470"
+    },
+    "Gleisi Hoffmann": {
+      "url": "https://www.camara.leg.br/internet/deputado/bandep/107283.jpg",
+      "credito": "Câmara dos Deputados",
+      "pagina": "https://www.camara.leg.br/deputados/107283"
+    },
+    "Benedita da Silva": {
+      "url": "https://www.camara.leg.br/internet/deputado/bandep/73701.jpg",
+      "credito": "Câmara dos Deputados",
+      "pagina": "https://www.camara.leg.br/deputados/73701"
+    },
+    "Jack Rocha": {
+      "url": "https://www.camara.leg.br/internet/deputado/bandep/220527.jpg",
+      "credito": "Câmara dos Deputados",
+      "pagina": "https://www.camara.leg.br/deputados/220527"
+    },
+    "Reginaldo Lopes": {
+      "url": "https://www.camara.leg.br/internet/deputado/bandep/74161.jpg",
+      "credito": "Câmara dos Deputados",
+      "pagina": "https://www.camara.leg.br/deputados/74161"
+    }
+  },
+  "tribunais": {
+    "AC": {
+      "url": "https://consepre.com.br/wp-content/uploads/2025/03/presidente-tjac.jpg",
+      "credito": "Consepre",
+      "pagina": "https://consepre.com.br/tribunal/tjac/"
+    },
+    "AL": {
+      "url": "https://consepre.com.br/wp-content/uploads/2025/03/Des.-Fabio-Jose-Bittencourt-Araujo.png",
+      "credito": "Consepre",
+      "pagina": "https://consepre.com.br/tribunal/tjal/"
+    },
+    "AM": {
+      "url": "https://consepre.com.br/wp-content/uploads/2025/03/Jomar_Fernandes_menor.jpg",
+      "credito": "Consepre",
+      "pagina": "https://consepre.com.br/tribunal/tjam/"
+    },
+    "AP": {
+      "url": "https://consepre.com.br/wp-content/uploads/2025/03/Jayme_Ferreira.jpeg",
+      "credito": "Consepre",
+      "pagina": "https://consepre.com.br/tribunal/tjap/",
+      "corte": [
+        0.53,
+        0.36,
+        0.28
+      ]
+    },
+    "BA": {
+      "url": "https://consepre.com.br/wp-content/uploads/2025/02/Des.-Jose-Edivaldo-Rocha-Rotondano.jpg",
+      "credito": "Consepre",
+      "pagina": "https://consepre.com.br/tribunal/tjba/"
+    },
+    "CE": {
+      "url": "https://consepre.com.br/wp-content/uploads/2025/02/Des.-Heraclito-Vieira-de-Sousa-Neto.jpg",
+      "credito": "Consepre",
+      "pagina": "https://consepre.com.br/tribunal/tjce/",
+      "corte": [
+        0.48,
+        0.27,
+        0.45
+      ]
+    },
+    "DF": {
+      "url": "https://consepre.com.br/wp-content/uploads/2025/03/Jair-Presidente-TJDF.jpeg",
+      "credito": "Consepre",
+      "pagina": "https://consepre.com.br/tribunal/tjdft/",
+      "corte": [
+        0.49,
+        0.3,
+        0.4
+      ]
+    },
+    "ES": {
+      "url": "https://consepre.com.br/wp-content/uploads/2025/02/Desa.-Janete-Vargas-Simoes.jpg",
+      "credito": "Consepre",
+      "pagina": "https://consepre.com.br/tribunal/tjes/"
+    },
+    "GO": {
+      "url": "https://consepre.com.br/wp-content/uploads/2025/02/presidente-tjgo.png",
+      "credito": "Consepre",
+      "pagina": "https://consepre.com.br/tribunal/tjgo/",
+      "corte": [
+        0.56,
+        0.32,
+        0.45
+      ]
+    },
+    "MA": {
+      "url": "https://consepre.com.br/wp-content/uploads/2025/02/presidente_ricardo_duailibe_27_04_2026_09_07_05.jpg",
+      "credito": "Consepre",
+      "pagina": "https://consepre.com.br/tribunal/tjma/"
+    },
+    "MG": {
+      "url": "https://consepre.com.br/wp-content/uploads/2025/02/Vicente-Oliveira.jpg",
+      "credito": "Consepre",
+      "pagina": "https://consepre.com.br/tribunal/tjmg/",
+      "corte": [
+        0.45,
+        0.38,
+        0.45
+      ]
+    },
+    "MS": {
+      "url": "https://consepre.com.br/wp-content/uploads/2025/03/Des.-Dorival-Renato-Pavan.jpg",
+      "credito": "Consepre",
+      "pagina": "https://consepre.com.br/tribunal/tjms/"
+    },
+    "MT": {
+      "url": "https://consepre.com.br/wp-content/uploads/2025/02/jose_zuquim.jpg",
+      "credito": "Consepre",
+      "pagina": "https://consepre.com.br/tribunal/tjmt/"
+    },
+    "PA": {
+      "url": "https://consepre.com.br/wp-content/uploads/2025/02/presidente-tjpa.png",
+      "credito": "Consepre",
+      "pagina": "https://consepre.com.br/tribunal/tjpa/",
+      "corte": [
+        0.54,
+        0.28,
+        0.35
+      ]
+    },
+    "PB": {
+      "url": "https://consepre.com.br/wp-content/uploads/2025/02/presidente-tjpb.jpg",
+      "credito": "Consepre",
+      "pagina": "https://consepre.com.br/tribunal/tjpb/"
+    },
+    "PE": {
+      "url": "https://consepre.com.br/wp-content/uploads/2025/02/Des.-Francisco-Jose-dos-Anjos-Bandeira-de-Mello.png",
+      "credito": "Consepre",
+      "pagina": "https://consepre.com.br/tribunal/tjpe/"
+    },
+    "PI": {
+      "url": "https://consepre.com.br/wp-content/uploads/2025/02/presidente-tjpi.jpg",
+      "credito": "Consepre",
+      "pagina": "https://consepre.com.br/tribunal/tjpi/"
+    },
+    "PR": {
+      "url": "https://consepre.com.br/wp-content/uploads/2025/03/presidente-tjpr.jpg",
+      "credito": "Consepre",
+      "pagina": "https://consepre.com.br/tribunal/tjpr/",
+      "corte": [
+        0.5,
+        0.4,
+        0.5
+      ]
+    },
+    "RJ": {
+      "url": "https://consepre.com.br/wp-content/uploads/2025/02/Des.-Ricardo-Couto-de-Castro.jpg",
+      "credito": "Consepre",
+      "pagina": "https://consepre.com.br/tribunal/tjrj/",
+      "corte": [
+        0.5,
+        0.36,
+        0.55
+      ]
+    },
+    "RN": {
+      "url": "https://consepre.com.br/wp-content/uploads/2025/02/ibanez_menor.jpg",
+      "credito": "Consepre",
+      "pagina": "https://consepre.com.br/tribunal/tjrn/"
+    },
+    "RO": {
+      "url": "https://consepre.com.br/wp-content/uploads/2025/03/Des.-Alexandre-Miguel.jpg",
+      "credito": "Consepre",
+      "pagina": "https://consepre.com.br/tribunal/tjro/"
+    },
+    "RR": {
+      "url": "https://consepre.com.br/wp-content/uploads/2025/03/presidente-tjrr.png",
+      "credito": "Consepre",
+      "pagina": "https://consepre.com.br/tribunal/tjrr/",
+      "corte": [
+        0.5,
+        0.28,
+        0.5
+      ]
+    },
+    "RS": {
+      "url": "https://consepre.com.br/wp-content/uploads/2025/02/Des.-Eduardo-Uhlein.png",
+      "credito": "Consepre",
+      "pagina": "https://consepre.com.br/tribunal/tjrs/"
+    },
+    "SC": {
+      "url": "https://consepre.com.br/wp-content/uploads/2025/03/TJSC.jpg.jpeg",
+      "credito": "Consepre",
+      "pagina": "https://consepre.com.br/tribunal/tjsc/",
+      "corte": [
+        0.48,
+        0.3,
+        0.35
+      ]
+    },
+    "SE": {
+      "url": "https://consepre.com.br/wp-content/uploads/2025/03/presidente-tjse.jpg",
+      "credito": "Consepre",
+      "pagina": "https://consepre.com.br/tribunal/tjse/",
+      "corte": [
+        0.5,
+        0.42,
+        0.5
+      ]
+    },
+    "SP": {
+      "url": "https://consepre.com.br/wp-content/uploads/2025/02/Des.-Francisco-Eduardo-Loureiro.png",
+      "credito": "Consepre",
+      "pagina": "https://consepre.com.br/tribunal/tjsp/"
+    },
+    "TO": {
+      "url": "https://consepre.com.br/wp-content/uploads/2025/03/Desa.-Maysa-Vendramini-Rosal-1.png",
+      "credito": "Consepre",
+      "pagina": "https://consepre.com.br/tribunal/tjto/",
+      "corte": [
+        0.48,
+        0.4,
+        0.4
+      ]
+    }
+  }
+}

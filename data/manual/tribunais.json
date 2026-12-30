@@ -1,0 +1,1031 @@
+{
+  "_leia": "hoje = direção atual do Tribunal de Justiça; proximo = direção já eleita. Sem \"proximo\", a gestão atual continua em 2027.",
+  "hoje": {
+    "AC": {
+      "nota": "Biênio 2025-2027.",
+      "pessoas": [
+        {
+          "nome": "Laudivon de Oliveira Nogueira",
+          "cargo": "Presidência"
+        },
+        {
+          "nome": "Regina Ferrari",
+          "cargo": "Vice-Presidência"
+        },
+        {
+          "nome": "Nonato Maia",
+          "cargo": "Corregedoria-Geral da Justiça"
+        }
+      ],
+      "fonte": {
+        "nome": "Consepre, Conselho de Presidentes dos Tribunais de Justiça",
+        "url": "https://consepre.com.br/tribunal/tjac/",
+        "consulta": "2026-12-29"
+      }
+    },
+    "AL": {
+      "nota": "Biênio 2025-2026.",
+      "pessoas": [
+        {
+          "nome": "Fábio José Bittencourt Araújo",
+          "cargo": "Presidência"
+        },
+        {
+          "nome": "Carlos Cavalcanti de Albuquerque Filho",
+          "cargo": "Vice-Presidência"
+        },
+        {
+          "nome": "Celyrio Adamastor Tenório Accioly",
+          "cargo": "Corregedoria-Geral da Justiça"
+        }
+      ],
+      "fonte": {
+        "nome": "Consepre, Conselho de Presidentes dos Tribunais de Justiça",
+        "url": "https://consepre.com.br/tribunal/tjal/",
+        "consulta": "2026-12-29"
+      }
+    },
+    "AM": {
+      "nota": "Biênio 2025-2026.",
+      "pessoas": [
+        {
+          "nome": "Jomar Ricardo Saunders Fernandes",
+          "cargo": "Presidência"
+        },
+        {
+          "nome": "Airton Luís Corrêa Gentil",
+          "cargo": "Vice-Presidência"
+        },
+        {
+          "nome": "José Hamilton Saraiva dos Santos",
+          "cargo": "Corregedoria-Geral da Justiça"
+        }
+      ],
+      "fonte": {
+        "nome": "Consepre, Conselho de Presidentes dos Tribunais de Justiça",
+        "url": "https://consepre.com.br/tribunal/tjam/",
+        "consulta": "2026-12-29"
+      }
+    },
+    "AP": {
+      "nota": "Biênio 2025-2027.",
+      "pessoas": [
+        {
+          "nome": "Jayme Henrique Ferreira",
+          "cargo": "Presidência"
+        },
+        {
+          "nome": "Carlos Augusto Tork de Oliveira",
+          "cargo": "Vice-Presidência"
+        },
+        {
+          "nome": "João Guilherme Lages Mendes",
+          "cargo": "Corregedoria-Geral da Justiça"
+        }
+      ],
+      "fonte": {
+        "nome": "Consepre, Conselho de Presidentes dos Tribunais de Justiça",
+        "url": "https://consepre.com.br/tribunal/tjap/",
+        "consulta": "2026-12-29"
+      }
+    },
+    "BA": {
+      "nota": "Biênio 2026-2028.",
+      "pessoas": [
+        {
+          "nome": "José Edivaldo Rocha Rotondano",
+          "cargo": "Presidência"
+        },
+        {
+          "nome": "Josevando Souza Andrade",
+          "cargo": "1ª Vice-Presidência"
+        },
+        {
+          "nome": "Mário Albiani Júnior",
+          "cargo": "2ª Vice-Presidência"
+        },
+        {
+          "nome": "Salomão Resedá",
+          "cargo": "Corregedoria-Geral da Justiça"
+        },
+        {
+          "nome": "Pilar Célia Tobio de Claro",
+          "cargo": "Corregedoria do Foro Extrajudicial"
+        }
+      ],
+      "fonte": {
+        "nome": "Consepre, Conselho de Presidentes dos Tribunais de Justiça",
+        "url": "https://consepre.com.br/tribunal/tjba/",
+        "consulta": "2026-12-29"
+      }
+    },
+    "CE": {
+      "nota": "Biênio 2025-2027.",
+      "pessoas": [
+        {
+          "nome": "Heráclito Vieira de Sousa Neto",
+          "cargo": "Presidência"
+        },
+        {
+          "nome": "Francisco Mauro Ferreira Liberato",
+          "cargo": "Vice-Presidência"
+        },
+        {
+          "nome": "Marlúcia de Araújo Bezerra",
+          "cargo": "Corregedoria-Geral da Justiça"
+        }
+      ],
+      "fonte": {
+        "nome": "Consepre, Conselho de Presidentes dos Tribunais de Justiça",
+        "url": "https://consepre.com.br/tribunal/tjce/",
+        "consulta": "2026-12-29"
+      }
+    },
+    "DF": {
+      "nota": "Biênio 2026-2028.",
+      "pessoas": [
+        {
+          "nome": "Jair Oliveira Soares",
+          "cargo": "Presidência"
+        },
+        {
+          "nome": "Fernando Antonio Habibe Pereira",
+          "cargo": "1ª Vice-Presidência"
+        },
+        {
+          "nome": "Teófilo Rodrigues Caetano Neto",
+          "cargo": "2ª Vice-Presidência"
+        },
+        {
+          "nome": "Arnoldo Camanho de Assis",
+          "cargo": "Corregedoria-Geral da Justiça"
+        }
+      ],
+      "fonte": {
+        "nome": "Consepre, Conselho de Presidentes dos Tribunais de Justiça",
+        "url": "https://consepre.com.br/tribunal/tjdft/",
+        "consulta": "2026-12-29"
+      }
+    },
+    "ES": {
+      "nota": "Biênio 2026-2027.",
+      "pessoas": [
+        {
+          "nome": "Janete Vargas Simões",
+          "cargo": "Presidência"
+        },
+        {
+          "nome": "Fernando Zardini Antonio",
+          "cargo": "Vice-Presidência"
+        },
+        {
+          "nome": "Ewerton Schwab Pinto Júnior",
+          "cargo": "Corregedoria-Geral da Justiça"
+        },
+        {
+          "nome": "Robson Luiz Albanez",
+          "cargo": "Vice-Corregedoria-Geral da Justiça"
+        }
+      ],
+      "fonte": {
+        "nome": "Consepre, Conselho de Presidentes dos Tribunais de Justiça",
+        "url": "https://consepre.com.br/tribunal/tjes/",
+        "consulta": "2026-12-29"
+      }
+    },
+    "GO": {
+      "nota": "Biênio 2025-2027.",
+      "pessoas": [
+        {
+          "nome": "Leandro Crispim",
+          "cargo": "Presidência"
+        },
+        {
+          "nome": "Fabiano Abel de Aragão Fernandes",
+          "cargo": "1ª Vice-Presidência"
+        },
+        {
+          "nome": "Rozana Fernandes Camapum",
+          "cargo": "2ª Vice-Presidência"
+        },
+        {
+          "nome": "Marcus da Costa Ferreira",
+          "cargo": "Corregedoria-Geral da Justiça"
+        },
+        {
+          "nome": "Anderson Máximo de Holanda",
+          "cargo": "Corregedoria do Foro Extrajudicial"
+        }
+      ],
+      "fonte": {
+        "nome": "Consepre, Conselho de Presidentes dos Tribunais de Justiça",
+        "url": "https://consepre.com.br/tribunal/tjgo/",
+        "consulta": "2026-12-29"
+      }
+    },
+    "MA": {
+      "nota": "Biênio 2026-2028.",
+      "pessoas": [
+        {
+          "nome": "Ricardo Tadeu Bugarin Duailibe",
+          "cargo": "Presidência"
+        },
+        {
+          "nome": "Gervásio Protásio dos Santos",
+          "cargo": "Vice-Presidência"
+        },
+        {
+          "nome": "José Gonçalo de Sousa Filho",
+          "cargo": "Corregedoria-Geral da Justiça do Maranhão"
+        },
+        {
+          "nome": "Angela Maria Moraes Salaz",
+          "cargo": "Corregedoria-Geral do Foro Extrajudicial"
+        }
+      ],
+      "fonte": {
+        "nome": "Consepre, Conselho de Presidentes dos Tribunais de Justiça",
+        "url": "https://consepre.com.br/tribunal/tjma/",
+        "consulta": "2026-12-29"
+      }
+    },
+    "MG": {
+      "nota": "Biênio 2026-2028.",
+      "pessoas": [
+        {
+          "nome": "Vicente de Oliveira Silva",
+          "cargo": "Presidência"
+        },
+        {
+          "nome": "Márcio Idalmo Santos Miranda",
+          "cargo": "1ª Vice-Presidência"
+        },
+        {
+          "nome": "Manoel dos Reis Morais",
+          "cargo": "2ª Vice-Presidência"
+        },
+        {
+          "nome": "Shirley Fenzi Bertão",
+          "cargo": "3ª Vice-Presidência"
+        },
+        {
+          "nome": "Raimundo Messias Júnior",
+          "cargo": "Corregedoria-Geral de Justiça"
+        },
+        {
+          "nome": "Leopoldo Mameluque",
+          "cargo": "Vice-Corregedoria-Geral de Justiça"
+        }
+      ],
+      "fonte": {
+        "nome": "Consepre, Conselho de Presidentes dos Tribunais de Justiça",
+        "url": "https://consepre.com.br/tribunal/tjmg/",
+        "consulta": "2026-12-29"
+      }
+    },
+    "MS": {
+      "nota": "Biênio 2025-2026.",
+      "pessoas": [
+        {
+          "nome": "Dorival Renato Pavan",
+          "cargo": "Presidência"
+        },
+        {
+          "nome": "Eduardo Machado Rocha",
+          "cargo": "Vice-Presidência"
+        },
+        {
+          "nome": "Ruy Celso Barbosa Florence",
+          "cargo": "Corregedoria-Geral da Justiça"
+        }
+      ],
+      "fonte": {
+        "nome": "Consepre, Conselho de Presidentes dos Tribunais de Justiça",
+        "url": "https://consepre.com.br/tribunal/tjms/",
+        "consulta": "2026-12-29"
+      }
+    },
+    "MT": {
+      "nota": "Biênio 2025-2026.",
+      "pessoas": [
+        {
+          "nome": "José Zuquim Nogueira",
+          "cargo": "Presidência"
+        },
+        {
+          "nome": "Nilza Maria Pôssas de Carvalho",
+          "cargo": "Vice-Presidência"
+        },
+        {
+          "nome": "José Luiz Leite Lindote",
+          "cargo": "Corregedoria-Geral da Justiça"
+        }
+      ],
+      "fonte": {
+        "nome": "Consepre, Conselho de Presidentes dos Tribunais de Justiça",
+        "url": "https://consepre.com.br/tribunal/tjmt/",
+        "consulta": "2026-12-29"
+      }
+    },
+    "PA": {
+      "nota": "Biênio 2025-2027.",
+      "pessoas": [
+        {
+          "nome": "Roberto Gonçalves de Moura",
+          "cargo": "Presidência"
+        },
+        {
+          "nome": "Luiz Gonzaga da Costa Neto",
+          "cargo": "Vice-Presidência"
+        },
+        {
+          "nome": "Maria Elvina Gemaque Taveira",
+          "cargo": "Corregedoria-Geral da Justiça"
+        }
+      ],
+      "fonte": {
+        "nome": "Consepre, Conselho de Presidentes dos Tribunais de Justiça",
+        "url": "https://consepre.com.br/tribunal/tjpa/",
+        "consulta": "2026-12-29"
+      }
+    },
+    "PB": {
+      "nota": "Biênio 2025-2026.",
+      "pessoas": [
+        {
+          "nome": "Frederico Martinho de Nóbrega Coutinho",
+          "cargo": "Presidência"
+        },
+        {
+          "nome": "João Batista Barbosa",
+          "cargo": "Vice-Presidência"
+        },
+        {
+          "nome": "Leandro dos Santos",
+          "cargo": "Corregedoria-Geral da Justiça"
+        }
+      ],
+      "fonte": {
+        "nome": "Consepre, Conselho de Presidentes dos Tribunais de Justiça",
+        "url": "https://consepre.com.br/tribunal/tjpb/",
+        "consulta": "2026-12-29"
+      }
+    },
+    "PE": {
+      "nota": "Biênio 2026-2028.",
+      "pessoas": [
+        {
+          "nome": "Francisco Bandeira de Mello",
+          "cargo": "Presidência"
+        },
+        {
+          "nome": "Alberto Nogueira Virgínio",
+          "cargo": "1ª Vice-Presidência"
+        },
+        {
+          "nome": "Fausto de Castro Campos",
+          "cargo": "2ª Vice-Presidência"
+        },
+        {
+          "nome": "Alexandre Guedes Alcoforado Assunção",
+          "cargo": "Corregedoria-Geral da Justiça"
+        }
+      ],
+      "fonte": {
+        "nome": "Consepre, Conselho de Presidentes dos Tribunais de Justiça",
+        "url": "https://consepre.com.br/tribunal/tjpe/",
+        "consulta": "2026-12-29"
+      }
+    },
+    "PI": {
+      "nota": "Biênio 2025-2026.",
+      "pessoas": [
+        {
+          "nome": "Aderson Antônio Brito Nogueira",
+          "cargo": "Presidência"
+        },
+        {
+          "nome": "Agrimar Rodrigues de Araújo",
+          "cargo": "Vice-Presidência"
+        },
+        {
+          "nome": "Erivan Lopes",
+          "cargo": "Corregedoria-Geral da Justiça"
+        },
+        {
+          "nome": "Hilo de Almeida Sousa",
+          "cargo": "Corregedoria do Foro Extrajudicial"
+        }
+      ],
+      "fonte": {
+        "nome": "Consepre, Conselho de Presidentes dos Tribunais de Justiça",
+        "url": "https://consepre.com.br/tribunal/tjpi/",
+        "consulta": "2026-12-29"
+      }
+    },
+    "PR": {
+      "nota": "Biênio 2025-2026.",
+      "pessoas": [
+        {
+          "nome": "Lidia Matiko Maejima",
+          "cargo": "Presidência"
+        },
+        {
+          "nome": "Hayton Lee Swain Filho",
+          "cargo": "1ª Vice-Presidência"
+        },
+        {
+          "nome": "Fábio Haick Dalla Vecchia",
+          "cargo": "2ª Vice-Presidência"
+        },
+        {
+          "nome": "Fernando Wolff Bodziak",
+          "cargo": "Corregedoria-Geral da Justiça"
+        },
+        {
+          "nome": "Ana Lúcia Lourenço",
+          "cargo": "Corregedoria do Foro Extrajudicial"
+        }
+      ],
+      "fonte": {
+        "nome": "Consepre, Conselho de Presidentes dos Tribunais de Justiça",
+        "url": "https://consepre.com.br/tribunal/tjpr/",
+        "consulta": "2026-12-29"
+      }
+    },
+    "RJ": {
+      "nota": "Biênio 2025-2026. O presidente do tribunal exerce interinamente o governo do estado.",
+      "pessoas": [
+        {
+          "nome": "Ricardo Couto de Castro",
+          "cargo": "Presidência"
+        },
+        {
+          "nome": "Suely Lopes Magalhães",
+          "cargo": "1ª Vice-Presidência"
+        },
+        {
+          "nome": "Maria Angélica G. Guerra Guedes",
+          "cargo": "2ª Vice-Presidência"
+        },
+        {
+          "nome": "Heleno Ribeiro Pereira Nunes",
+          "cargo": "3ª Vice-Presidência"
+        },
+        {
+          "nome": "Cláudio Brandão de Oliveira",
+          "cargo": "Corregedoria-Geral da Justiça"
+        }
+      ],
+      "fonte": {
+        "nome": "Consepre, Conselho de Presidentes dos Tribunais de Justiça",
+        "url": "https://consepre.com.br/tribunal/tjrj/",
+        "consulta": "2026-12-29"
+      }
+    },
+    "RN": {
+      "nota": "Biênio 2025-2026.",
+      "pessoas": [
+        {
+          "nome": "Ibanez Monteiro da Silva",
+          "cargo": "Presidência"
+        },
+        {
+          "nome": "Berenice Capuxú de Araújo Roque",
+          "cargo": "Vice-Presidência"
+        },
+        {
+          "nome": "Sandra Simões de Souza Dantas Elali",
+          "cargo": "Corregedoria-Geral da Justiça"
+        }
+      ],
+      "fonte": {
+        "nome": "Consepre, Conselho de Presidentes dos Tribunais de Justiça",
+        "url": "https://consepre.com.br/tribunal/tjrn/",
+        "consulta": "2026-12-29"
+      }
+    },
+    "RO": {
+      "nota": "Biênio 2026-2027.",
+      "pessoas": [
+        {
+          "nome": "Alexandre Miguel",
+          "cargo": "Presidência"
+        },
+        {
+          "nome": "Francisco Borges Ferreira Neto",
+          "cargo": "Vice-Presidência"
+        },
+        {
+          "nome": "Glodner Luiz Pauletto",
+          "cargo": "Corregedoria-Geral da Justiça"
+        }
+      ],
+      "fonte": {
+        "nome": "Consepre, Conselho de Presidentes dos Tribunais de Justiça",
+        "url": "https://consepre.com.br/tribunal/tjro/",
+        "consulta": "2026-12-29"
+      }
+    },
+    "RR": {
+      "nota": "Biênio 2025-2027.",
+      "pessoas": [
+        {
+          "nome": "Leonardo Pachede de Faria Cupello",
+          "cargo": "Presidência"
+        },
+        {
+          "nome": "Almiro José Mello Padilha",
+          "cargo": "Vice-Presidência"
+        },
+        {
+          "nome": "Erick Cavalcanti Linhares Lima",
+          "cargo": "Corregedoria-Geral da Justiça"
+        }
+      ],
+      "fonte": {
+        "nome": "Consepre, Conselho de Presidentes dos Tribunais de Justiça",
+        "url": "https://consepre.com.br/tribunal/tjrr/",
+        "consulta": "2026-12-29"
+      }
+    },
+    "RS": {
+      "nota": "Biênio 2026-2027.",
+      "pessoas": [
+        {
+          "nome": "Eduardo Uhlein",
+          "cargo": "Presidência"
+        },
+        {
+          "nome": "Cláudio Luís Martinewski",
+          "cargo": "1ª Vice-Presidência"
+        },
+        {
+          "nome": "Rosane Wanner da Silva Bordasch",
+          "cargo": "2ª Vice-Presidência"
+        },
+        {
+          "nome": "Ana Paula Dalbosco",
+          "cargo": "3ª Vice-Presidência"
+        },
+        {
+          "nome": "Ricardo Pippi Schmidt",
+          "cargo": "Corregedoria-Geral da Justiça"
+        }
+      ],
+      "fonte": {
+        "nome": "Consepre, Conselho de Presidentes dos Tribunais de Justiça",
+        "url": "https://consepre.com.br/tribunal/tjrs/",
+        "consulta": "2026-12-29"
+      }
+    },
+    "SC": {
+      "nota": "Biênio 2026-2028.",
+      "pessoas": [
+        {
+          "nome": "Rubens Schulz",
+          "cargo": "Presidência"
+        },
+        {
+          "nome": "André Luiz Dacol",
+          "cargo": "1ª Vice-Presidência"
+        },
+        {
+          "nome": "José Agenor de Aragão",
+          "cargo": "2ª Vice-Presidência"
+        },
+        {
+          "nome": "Márcio Rocha Cardoso",
+          "cargo": "3ª Vice-Presidência"
+        },
+        {
+          "nome": "Dinart Francisco Machado",
+          "cargo": "Corregedoria-Geral da Justiça"
+        },
+        {
+          "nome": "Rosane Portella Wolff",
+          "cargo": "Corregedoria do Foro Extrajudicial"
+        }
+      ],
+      "fonte": {
+        "nome": "Consepre, Conselho de Presidentes dos Tribunais de Justiça",
+        "url": "https://consepre.com.br/tribunal/tjsc/",
+        "consulta": "2026-12-29"
+      }
+    },
+    "SE": {
+      "nota": "Biênio 2025-2027.",
+      "pessoas": [
+        {
+          "nome": "Iolanda Santos Guimarães",
+          "cargo": "Presidência"
+        },
+        {
+          "nome": "Etélio de Carvalho Prado Junior",
+          "cargo": "Vice-Presidência"
+        },
+        {
+          "nome": "Edivaldo dos Santos",
+          "cargo": "Corregedoria-Geral da Justiça"
+        }
+      ],
+      "fonte": {
+        "nome": "Consepre, Conselho de Presidentes dos Tribunais de Justiça",
+        "url": "https://consepre.com.br/tribunal/tjse/",
+        "consulta": "2026-12-29"
+      }
+    },
+    "SP": {
+      "nota": "Biênio 2026-2028.",
+      "pessoas": [
+        {
+          "nome": "Francisco Eduardo Loureiro",
+          "cargo": "Presidência"
+        },
+        {
+          "nome": "Luís Francisco Aguilar Cortez",
+          "cargo": "Vice-Presidência"
+        },
+        {
+          "nome": "Silvia Rocha",
+          "cargo": "Corregedoria-Geral da Justiça"
+        }
+      ],
+      "fonte": {
+        "nome": "Consepre, Conselho de Presidentes dos Tribunais de Justiça",
+        "url": "https://consepre.com.br/tribunal/tjsp/",
+        "consulta": "2026-12-29"
+      }
+    },
+    "TO": {
+      "nota": "Biênio 2025-2027.",
+      "pessoas": [
+        {
+          "nome": "Maysa Vendramini Rosal",
+          "cargo": "Presidência"
+        },
+        {
+          "nome": "Jacqueline Adorno de La Cruz Barbosa",
+          "cargo": "Vice-Presidência"
+        },
+        {
+          "nome": "Pedro Nelson de Miranda Coutinho",
+          "cargo": "Corregedoria-Geral da Justiça"
+        },
+        {
+          "nome": "Adolfo Amaro Mendes",
+          "cargo": "Vice-Corregedoria-Geral da Justiça"
+        }
+      ],
+      "fonte": {
+        "nome": "Consepre, Conselho de Presidentes dos Tribunais de Justiça",
+        "url": "https://consepre.com.br/tribunal/tjto/",
+        "consulta": "2026-12-29"
+      }
+    }
+  },
+  "proximo": {
+    "AC": {
+      "nota": "Biênio 2027-2029, com posse em fevereiro de 2027.",
+      "pessoas": [
+        {
+          "nome": "Júnior Alberto",
+          "cargo": "Presidência"
+        },
+        {
+          "nome": "Waldirene Cordeiro",
+          "cargo": "Vice-Presidência"
+        },
+        {
+          "nome": "Regina Ferrari",
+          "cargo": "Corregedoria-Geral da Justiça"
+        }
+      ],
+      "fonte": {
+        "nome": "A Gazeta do Acre",
+        "url": "https://agazetadoacre.com/2026/10/noticias/geral/desembargador-junior-alberto-e-eleito-presidente-do-tribunal-de-justica-do-acre-para-o-bienio-2027-2029/",
+        "consulta": "2026-12-29"
+      }
+    },
+    "AL": {
+      "nota": "Biênio 2027-2028, com início em 15/01/2027.",
+      "pessoas": [
+        {
+          "nome": "João Luiz Azevedo Lessa",
+          "cargo": "Presidência"
+        },
+        {
+          "nome": "Ivan Vasconcelos Brito Júnior",
+          "cargo": "Vice-Presidência"
+        },
+        {
+          "nome": "Fábio Costa de Almeida Ferrario",
+          "cargo": "Corregedoria-Geral da Justiça"
+        }
+      ],
+      "fonte": {
+        "nome": "Gazeta de Alagoas",
+        "url": "https://www.gazetadealagoas.com.br/politica/933093/joao-luiz-lessa-e-eleito-presidente-do-tjal-para-bienio-2027-2028",
+        "consulta": "2026-12-29"
+      }
+    },
+    "AM": {
+      "nota": "Biênio 2027-2028, com posse nos primeiros dias de janeiro de 2027.",
+      "pessoas": [
+        {
+          "nome": "Airton Gentil",
+          "cargo": "Presidência"
+        },
+        {
+          "nome": "Onilza Gerth",
+          "cargo": "Vice-Presidência"
+        },
+        {
+          "nome": "Vânia Marinho",
+          "cargo": "Corregedoria-Geral da Justiça"
+        }
+      ],
+      "fonte": {
+        "nome": "TJAM",
+        "url": "https://www.tjam.jus.br/index.php/menu/sala-de-imprensa/18033-desembargadores-airton-gentil-onilza-gerth-e-vania-marinho-sao-escolhidos-para-dirigir-o-tjam-no-bienio-2027-2028",
+        "consulta": "2026-12-29"
+      }
+    },
+    "AP": {
+      "nota": "Biênio 2027-2029, com posse em 26/02/2027.",
+      "pessoas": [
+        {
+          "nome": "Stella Simonne Ramos",
+          "cargo": "Presidência"
+        },
+        {
+          "nome": "Adão Carvalho",
+          "cargo": "Vice-Presidência"
+        },
+        {
+          "nome": "Carlos Tork",
+          "cargo": "Corregedoria-Geral da Justiça"
+        }
+      ],
+      "fonte": {
+        "nome": "Blog de Rocha",
+        "url": "https://www.blogderocha.com.br/tjap-elege-os-novos-dirigentes-do-judiciario-amapaense-para-o-bienio-2027-2029/",
+        "consulta": "2026-12-29"
+      }
+    },
+    "CE": {
+      "nota": "Biênio 2027-2029, com posse em 22/01/2027.",
+      "pessoas": [
+        {
+          "nome": "Francisco Mauro Ferreira Liberato",
+          "cargo": "Presidência"
+        },
+        {
+          "nome": "José Tarcílio Souza da Silva",
+          "cargo": "Vice-Presidência"
+        },
+        {
+          "nome": "Mário Parente Teófilo Neto",
+          "cargo": "Corregedoria-Geral da Justiça"
+        }
+      ],
+      "fonte": {
+        "nome": "TJCE",
+        "url": "https://www.tjce.jus.br/noticias/pleno-do-tjce-elege-dirigentes-para-o-bienio-2027-2029/",
+        "consulta": "2026-12-29"
+      }
+    },
+    "GO": {
+      "nota": "Biênio 2027-2029, com posse em fevereiro de 2027.",
+      "pessoas": [
+        {
+          "nome": "Marcus da Costa Ferreira",
+          "cargo": "Presidência"
+        },
+        {
+          "nome": "Sandra Teodoro",
+          "cargo": "Corregedoria-Geral da Justiça"
+        }
+      ],
+      "fonte": {
+        "nome": "Rota Jurídica",
+        "url": "https://www.rotajuridica.com.br/?p=180392",
+        "consulta": "2026-12-29"
+      }
+    },
+    "MS": {
+      "nota": "Biênio 2027-2028, com posse em 29/01/2027.",
+      "pessoas": [
+        {
+          "nome": "Luiz Tadeu Barbosa Silva",
+          "cargo": "Presidência"
+        },
+        {
+          "nome": "Marco André Nogueira Hanson",
+          "cargo": "Vice-Presidência"
+        },
+        {
+          "nome": "Eduardo Machado Rocha",
+          "cargo": "Corregedoria-Geral da Justiça"
+        }
+      ],
+      "fonte": {
+        "nome": "O Estado Online",
+        "url": "https://oestadoonline.com.br/politica/posse-do-presidente-eleito-do-tribunal-de-justica-do-mato-grosso-do-sul-tem-data-marcada/",
+        "consulta": "2026-12-29"
+      }
+    },
+    "MT": {
+      "nota": "Biênio 2027-2028. A posse foi em 18/12/2026 e a gestão começa em 01/01/2027.",
+      "pessoas": [
+        {
+          "nome": "José Luiz Leite Lindote",
+          "cargo": "Presidência"
+        },
+        {
+          "nome": "Gilberto Giraldelli",
+          "cargo": "Vice-Presidência"
+        },
+        {
+          "nome": "Helena Maria Bezerra Ramos",
+          "cargo": "Corregedoria-Geral da Justiça"
+        }
+      ],
+      "fonte": {
+        "nome": "Olhar Direto",
+        "url": "https://www.olhardireto.com.br/juridico/noticias/nova-gestao-do-tjmt-toma-posse-nesta-sexta-lindote-assume-a-presidencia-em-2027",
+        "consulta": "2026-12-29"
+      }
+    },
+    "PA": {
+      "nota": "Biênio 2027-2029, com posse em fevereiro de 2027.",
+      "pessoas": [
+        {
+          "nome": "Luiz Gonzaga da Costa Neto",
+          "cargo": "Presidência"
+        },
+        {
+          "nome": "José Torquato Araújo de Alencar",
+          "cargo": "Vice-Presidência"
+        },
+        {
+          "nome": "José Antônio Ferreira Cavalcante",
+          "cargo": "Corregedoria-Geral da Justiça"
+        }
+      ],
+      "fonte": {
+        "nome": "Diário do Pará",
+        "url": "https://diariodopara.com.br/para/tjpa-elege-novo-presidente-para-o-bienio-2027-2029-veja-quem-assume/",
+        "consulta": "2026-12-29"
+      }
+    },
+    "PB": {
+      "nota": "Biênio 2027-2028. Data de posse não localizada.",
+      "pessoas": [
+        {
+          "nome": "José Ricardo Porto",
+          "cargo": "Presidência"
+        }
+      ],
+      "fonte": {
+        "nome": "A União",
+        "url": "https://auniao.pb.gov.br/noticias/caderno_politicas/tjpb-define-nova-mesa-diretora",
+        "consulta": "2026-12-29"
+      }
+    },
+    "PI": {
+      "nota": "Biênio 2027-2028. Data de posse não localizada.",
+      "pessoas": [
+        {
+          "nome": "Agrimar Rodrigues de Araújo",
+          "cargo": "Presidência"
+        },
+        {
+          "nome": "Dioclécio Sousa da Silva",
+          "cargo": "Vice-Presidência"
+        },
+        {
+          "nome": "Aderson Antônio Brito Nogueira",
+          "cargo": "Corregedoria-Geral da Justiça"
+        }
+      ],
+      "fonte": {
+        "nome": "Associação dos Magistrados Piauienses",
+        "url": "https://www.amapi.org.br/desembargador-agrimar-rodrigues-e-eleito-presidente-do-tjpi-para-o-bienio-2027-2028/",
+        "consulta": "2026-12-29"
+      }
+    },
+    "PR": {
+      "nota": "Biênio 2027-2028. Data de posse não localizada.",
+      "pessoas": [
+        {
+          "nome": "Jucimar Novochadlo",
+          "cargo": "Presidência"
+        },
+        {
+          "nome": "Rogério Luis Nielsen Kanayama (1ª Vice)",
+          "cargo": "Vice-Presidência"
+        }
+      ],
+      "fonte": {
+        "nome": "Bem Paraná",
+        "url": "https://www.bemparana.com.br/noticias/politica/jucimar-novochadlo-presidente-tjpr/",
+        "consulta": "2026-12-29"
+      }
+    },
+    "RJ": {
+      "nota": "Biênio 2027-2028. A imprensa informa posse em 19/02/2027.",
+      "pessoas": [
+        {
+          "nome": "Elton Martinez Carvalho Leme",
+          "cargo": "Presidência"
+        },
+        {
+          "nome": "Mauro Dickstein (1ª Vice)",
+          "cargo": "Vice-Presidência"
+        },
+        {
+          "nome": "Cláudio Luis Braga dell'Orto",
+          "cargo": "Corregedoria-Geral da Justiça"
+        }
+      ],
+      "fonte": {
+        "nome": "Diário do Rio",
+        "url": "https://diariodorio.com/politica/2026/11/30/elton-leme-e-eleito-presidente-do-tribunal-de-justica-do-rio-com-132-votos.html",
+        "consulta": "2026-12-29"
+      }
+    },
+    "RN": {
+      "nota": "Biênio 2027-2028. Data de posse não localizada.",
+      "pessoas": [
+        {
+          "nome": "Glauber Rêgo",
+          "cargo": "Presidência"
+        },
+        {
+          "nome": "Ibanez Monteiro",
+          "cargo": "Vice-Presidência"
+        },
+        {
+          "nome": "Berenice Capuxú",
+          "cargo": "Corregedoria-Geral da Justiça"
+        }
+      ],
+      "fonte": {
+        "nome": "Agora RN",
+        "url": "https://agorarn.com.br/rn/glauber-rego-presidente-tjrn-2027-2028/",
+        "consulta": "2026-12-29"
+      }
+    },
+    "RR": {
+      "nota": "Biênio 2027-2029. Data de posse não localizada.",
+      "pessoas": [
+        {
+          "nome": "Erick Linhares",
+          "cargo": "Presidência"
+        }
+      ],
+      "fonte": {
+        "nome": "TJRR, notícia de 16/12/2026",
+        "url": "https://www.tjrr.jus.br",
+        "consulta": "2026-12-29"
+      }
+    },
+    "SE": {
+      "nota": "Biênio 2027-2029, com posse no início de fevereiro de 2027.",
+      "pessoas": [
+        {
+          "nome": "Diógenes Barreto",
+          "cargo": "Presidência"
+        },
+        {
+          "nome": "João Hora Neto",
+          "cargo": "Vice-Presidência"
+        },
+        {
+          "nome": "Simone de Oliveira Fraga",
+          "cargo": "Corregedoria-Geral da Justiça"
+        }
+      ],
+      "fonte": {
+        "nome": "TJSE",
+        "url": "https://agencia.tjse.jus.br/noticias/item/16953-pleno-do-tribunal-de-justica-de-sergipe-elege-mesa-diretora-para-o-bienio-2027-2029",
+        "consulta": "2026-12-29"
+      }
+    },
+    "TO": {
+      "nota": "Biênio 2027-2029. Data de posse não localizada.",
+      "pessoas": [
+        {
+          "nome": "Pedro Nelson de Miranda Coutinho",
+          "cargo": "Presidência"
+        }
+      ],
+      "fonte": {
+        "nome": "TJDFT",
+        "url": "https://www.tjdft.jus.br/institucional/imprensa/noticias/2026/outubro/presidente-em-exercicio-do-tjdft-recebe-presidente-eleito-do-tjto-e-vice-almirante-da-marinha",
+        "consulta": "2026-12-29"
+      }
+    }
+  }
+}

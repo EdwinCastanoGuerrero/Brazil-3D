@@ -1,0 +1,532 @@
+{
+  "_leia": "Quem governa hoje. Depois da posse de 06/01/2027, troque pelos eleitos (veja o README).",
+  "estados": {
+    "AC": {
+      "nota": "O cargo de vice está vago.",
+      "pessoas": [
+        {
+          "nome": "Mailza Assis",
+          "cargo": "Governo",
+          "partido": "PP",
+          "obs": "No cargo desde 02/04/2026, após a renúncia do titular",
+          "tse": "2026/10002544107"
+        }
+      ],
+      "fonte": {
+        "nome": "Portal oficial do governo",
+        "url": "https://agencia.ac.gov.br",
+        "consulta": "2026-12-29"
+      }
+    },
+    "AL": {
+      "nota": "O cargo de vice está vago.",
+      "pessoas": [
+        {
+          "nome": "Marcelo Victor",
+          "cargo": "Governador em exercício",
+          "partido": "MDB",
+          "obs": "Em exercício desde 06/12/2026, como presidente da Assembleia, após a renúncia de Paulo Dantas",
+          "tse": "2026/20002548099"
+        }
+      ],
+      "fonte": {
+        "nome": "Portal oficial do governo",
+        "url": "https://alagoas.al.gov.br",
+        "consulta": "2026-12-29"
+      }
+    },
+    "AP": {
+      "pessoas": [
+        {
+          "nome": "Clécio Luís",
+          "cargo": "Governo",
+          "partido": "UNIÃO",
+          "obs": "Eleito em 2022",
+          "tse": "2026/30002536311"
+        },
+        {
+          "nome": "Teles Júnior",
+          "cargo": "Vice-governo",
+          "tse": "2026/30002536310"
+        }
+      ],
+      "fonte": {
+        "nome": "Portal oficial do governo",
+        "url": "https://agenciaamapa.com.br",
+        "consulta": "2026-12-29"
+      }
+    },
+    "AM": {
+      "pessoas": [
+        {
+          "nome": "Roberto Cidade",
+          "cargo": "Governo",
+          "partido": "UNIÃO",
+          "obs": "No cargo desde 04/04/2026; eleito pela Assembleia em 04/05/2026 para concluir o mandato",
+          "tse": "2026/40002541741"
+        },
+        {
+          "nome": "Serafim Corrêa",
+          "cargo": "Vice-governo",
+          "tse": "2026/40002541740"
+        }
+      ],
+      "fonte": {
+        "nome": "Portal oficial do governo",
+        "url": "https://www.agenciaamazonas.am.gov.br",
+        "consulta": "2026-12-29"
+      }
+    },
+    "BA": {
+      "pessoas": [
+        {
+          "nome": "Jerônimo Rodrigues",
+          "cargo": "Governo",
+          "partido": "PT",
+          "obs": "Eleito em 2022",
+          "tse": "2026/50002536314"
+        },
+        {
+          "nome": "Geraldo Júnior",
+          "cargo": "Vice-governo",
+          "partido": "MDB",
+          "tse": "2026/50002536315"
+        }
+      ],
+      "fonte": {
+        "nome": "Lista de governadores (Wikipédia), conferida com notícias de dezembro de 2026",
+        "url": "https://pt.wikipedia.org/wiki/Lista_de_governadores_das_unidades_federativas_do_Brasil",
+        "consulta": "2026-12-29"
+      }
+    },
+    "CE": {
+      "pessoas": [
+        {
+          "nome": "Elmano de Freitas",
+          "cargo": "Governo",
+          "partido": "PT",
+          "obs": "Eleito em 2022",
+          "tse": "2026/60002543969"
+        },
+        {
+          "nome": "Jade Romero",
+          "cargo": "Vice-governo",
+          "tse": "2026/60002540708"
+        }
+      ],
+      "fonte": {
+        "nome": "Lista de governadores (Wikipédia), conferida com notícias de dezembro de 2026",
+        "url": "https://pt.wikipedia.org/wiki/Lista_de_governadores_das_unidades_federativas_do_Brasil",
+        "consulta": "2026-12-29"
+      }
+    },
+    "DF": {
+      "nota": "O cargo de vice está vago.",
+      "pessoas": [
+        {
+          "nome": "Celina Leão",
+          "cargo": "Governo",
+          "partido": "PP",
+          "obs": "No cargo desde 30/03/2026, após a renúncia do titular",
+          "tse": "2026/70002553055"
+        }
+      ],
+      "fonte": {
+        "nome": "Portal oficial do governo",
+        "url": "https://www.agenciabrasilia.df.gov.br/w/em-primeiro-ato-como-governadora-celina-leao-lanca-programa-gdf-na-sua-porta-no-itapoa",
+        "consulta": "2026-12-29"
+      }
+    },
+    "ES": {
+      "nota": "O cargo de vice está vago.",
+      "pessoas": [
+        {
+          "nome": "Ricardo Ferraço",
+          "cargo": "Governo",
+          "partido": "MDB",
+          "obs": "No cargo desde 02/04/2026, após a renúncia do titular",
+          "tse": "2026/80002552172"
+        }
+      ],
+      "fonte": {
+        "nome": "Lista de governadores (Wikipédia), conferida com notícias de dezembro de 2026",
+        "url": "https://pt.wikipedia.org/wiki/Lista_de_governadores_das_unidades_federativas_do_Brasil",
+        "consulta": "2026-12-29"
+      }
+    },
+    "GO": {
+      "nota": "O cargo de vice está vago.",
+      "pessoas": [
+        {
+          "nome": "Daniel Vilela",
+          "cargo": "Governo",
+          "partido": "MDB",
+          "obs": "No cargo desde 31/03/2026, após a renúncia do titular",
+          "tse": "2026/90002540993"
+        }
+      ],
+      "fonte": {
+        "nome": "Portal oficial do governo",
+        "url": "https://goias.gov.br",
+        "consulta": "2026-12-29"
+      }
+    },
+    "MA": {
+      "pessoas": [
+        {
+          "nome": "Carlos Brandão",
+          "cargo": "Governo",
+          "partido": "MDB",
+          "obs": "Eleito em 2022",
+          "tse": "2022/100001667487"
+        },
+        {
+          "nome": "Felipe Camarão",
+          "cargo": "Vice-governo",
+          "tse": "2026/100002542556"
+        }
+      ],
+      "fonte": {
+        "nome": "Lista de governadores (Wikipédia), conferida com notícias de dezembro de 2026",
+        "url": "https://pt.wikipedia.org/wiki/Lista_de_governadores_das_unidades_federativas_do_Brasil",
+        "consulta": "2026-12-29"
+      }
+    },
+    "MT": {
+      "nota": "O cargo de vice está vago. Segundo a imprensa local, o presidente da Assembleia, Max Russi, responde pelo governo de 24/12 a 31/12/2026, durante a licença do governador.",
+      "pessoas": [
+        {
+          "nome": "Otaviano Pivetta",
+          "cargo": "Governo",
+          "partido": "REPUBLICANOS",
+          "obs": "No cargo desde 31/03/2026, após a renúncia do titular",
+          "tse": "2026/110002551480"
+        }
+      ],
+      "fonte": {
+        "nome": "Lista de governadores (Wikipédia), conferida com notícias de dezembro de 2026",
+        "url": "https://pt.wikipedia.org/wiki/Lista_de_governadores_das_unidades_federativas_do_Brasil",
+        "consulta": "2026-12-29"
+      }
+    },
+    "MS": {
+      "pessoas": [
+        {
+          "nome": "Eduardo Riedel",
+          "cargo": "Governo",
+          "partido": "PP",
+          "obs": "Eleito em 2022",
+          "tse": "2026/120002536582"
+        },
+        {
+          "nome": "Barbosinha",
+          "cargo": "Vice-governo",
+          "partido": "REPUBLICANOS",
+          "tse": "2026/120002536581"
+        }
+      ],
+      "fonte": {
+        "nome": "Lista de governadores (Wikipédia), conferida com notícias de dezembro de 2026",
+        "url": "https://pt.wikipedia.org/wiki/Lista_de_governadores_das_unidades_federativas_do_Brasil",
+        "consulta": "2026-12-29"
+      }
+    },
+    "MG": {
+      "nota": "O cargo de vice está vago.",
+      "pessoas": [
+        {
+          "nome": "Mateus Simões",
+          "cargo": "Governo",
+          "partido": "PSD",
+          "obs": "No cargo desde 22/03/2026, após a renúncia do titular",
+          "tse": "2026/130002541911"
+        }
+      ],
+      "fonte": {
+        "nome": "Agência Minas",
+        "url": "https://agenciaminas.mg.gov.br/noticia/mateus-simoes-e-empossado-governador-e-reforca-projeto-de-desenvolvimento-de-minas-gerais",
+        "consulta": "2026-12-29"
+      }
+    },
+    "PA": {
+      "nota": "O cargo de vice está vago.",
+      "pessoas": [
+        {
+          "nome": "Hana Ghassan",
+          "cargo": "Governo",
+          "partido": "MDB",
+          "obs": "No cargo desde 02/04/2026, após a renúncia do titular",
+          "tse": "2026/140002551598"
+        }
+      ],
+      "fonte": {
+        "nome": "Portal oficial do governo",
+        "url": "https://agenciapara.com.br",
+        "consulta": "2026-12-29"
+      }
+    },
+    "PB": {
+      "nota": "O cargo de vice está vago.",
+      "pessoas": [
+        {
+          "nome": "Lucas Ribeiro",
+          "cargo": "Governo",
+          "partido": "PP",
+          "obs": "No cargo desde 02/04/2026, após a renúncia do titular",
+          "tse": "2026/150002551789"
+        }
+      ],
+      "fonte": {
+        "nome": "Lista de governadores (Wikipédia), conferida com notícias de dezembro de 2026",
+        "url": "https://pt.wikipedia.org/wiki/Lista_de_governadores_das_unidades_federativas_do_Brasil",
+        "consulta": "2026-12-29"
+      }
+    },
+    "PR": {
+      "pessoas": [
+        {
+          "nome": "Ratinho Júnior",
+          "cargo": "Governo",
+          "partido": "PSD",
+          "obs": "Eleito em 2022",
+          "tse": "2022/160001614467"
+        },
+        {
+          "nome": "Darci Piana",
+          "cargo": "Vice-governo",
+          "tse": "2022/160001614468"
+        }
+      ],
+      "fonte": {
+        "nome": "Portal oficial do governo",
+        "url": "https://www.parana.pr.gov.br/aen",
+        "consulta": "2026-12-29"
+      }
+    },
+    "PE": {
+      "pessoas": [
+        {
+          "nome": "Raquel Lyra",
+          "cargo": "Governo",
+          "partido": "PSD",
+          "obs": "Eleita em 2022",
+          "tse": "2026/170002537227"
+        },
+        {
+          "nome": "Priscila Krause",
+          "cargo": "Vice-governo",
+          "partido": "PSD",
+          "tse": "2026/170002537228"
+        }
+      ],
+      "fonte": {
+        "nome": "Lista de governadores (Wikipédia), conferida com notícias de dezembro de 2026",
+        "url": "https://pt.wikipedia.org/wiki/Lista_de_governadores_das_unidades_federativas_do_Brasil",
+        "consulta": "2026-12-29"
+      }
+    },
+    "PI": {
+      "pessoas": [
+        {
+          "nome": "Rafael Fonteles",
+          "cargo": "Governo",
+          "partido": "PT",
+          "obs": "Eleito em 2022",
+          "tse": "2026/180002532987"
+        },
+        {
+          "nome": "Themístocles Filho",
+          "cargo": "Vice-governo",
+          "tse": "2026/180002536234"
+        }
+      ],
+      "fonte": {
+        "nome": "Portal oficial do governo",
+        "url": "https://www.pi.gov.br/governador/",
+        "consulta": "2026-12-29"
+      }
+    },
+    "RJ": {
+      "nota": "O cargo de vice está vago.",
+      "pessoas": [
+        {
+          "nome": "Ricardo Couto",
+          "cargo": "Governador em exercício",
+          "obs": "Em exercício desde 23/03/2026, como presidente do Tribunal de Justiça, após a renúncia de Cláudio Castro",
+          "fotoTribunal": "RJ"
+        }
+      ],
+      "fonte": {
+        "nome": "Agência Brasil",
+        "url": "https://agenciabrasil.ebc.com.br/tags/ricardo-couto",
+        "consulta": "2026-12-29"
+      }
+    },
+    "RN": {
+      "pessoas": [
+        {
+          "nome": "Fátima Bezerra",
+          "cargo": "Governo",
+          "partido": "PT",
+          "obs": "Eleita em 2022",
+          "tse": "2022/200001608810"
+        },
+        {
+          "nome": "Walter Alves",
+          "cargo": "Vice-governo",
+          "tse": "2026/200002534363"
+        }
+      ],
+      "fonte": {
+        "nome": "Portal oficial do governo",
+        "url": "https://www.rn.gov.br",
+        "consulta": "2026-12-29"
+      }
+    },
+    "RS": {
+      "pessoas": [
+        {
+          "nome": "Eduardo Leite",
+          "cargo": "Governo",
+          "partido": "PSD",
+          "obs": "Eleito em 2022",
+          "tse": "2022/210001609847"
+        },
+        {
+          "nome": "Gabriel Souza",
+          "cargo": "Vice-governo",
+          "tse": "2026/210002542892"
+        }
+      ],
+      "fonte": {
+        "nome": "Portal oficial do governo",
+        "url": "https://www.estado.rs.gov.br/inicial",
+        "consulta": "2026-12-29"
+      }
+    },
+    "RO": {
+      "pessoas": [
+        {
+          "nome": "Marcos Rocha",
+          "cargo": "Governo",
+          "partido": "PSD",
+          "obs": "Eleito em 2022",
+          "tse": "2022/220001609511"
+        },
+        {
+          "nome": "Sérgio Gonçalves",
+          "cargo": "Vice-governo",
+          "tse": "2022/220001609510"
+        }
+      ],
+      "fonte": {
+        "nome": "Lista de governadores (Wikipédia), conferida com notícias de dezembro de 2026",
+        "url": "https://pt.wikipedia.org/wiki/Lista_de_governadores_das_unidades_federativas_do_Brasil",
+        "consulta": "2026-12-29"
+      }
+    },
+    "RR": {
+      "nota": "O cargo de vice está vago.",
+      "pessoas": [
+        {
+          "nome": "Soldado Sampaio",
+          "cargo": "Governo",
+          "partido": "REPUBLICANOS",
+          "obs": "Em exercício desde 30/04/2026, como presidente da Assembleia, após a cassação de Edilson Damião",
+          "tse": "2026/230002551571"
+        }
+      ],
+      "fonte": {
+        "nome": "Portal oficial do governo",
+        "url": "https://portal.rr.gov.br/governador/",
+        "consulta": "2026-12-29"
+      }
+    },
+    "SC": {
+      "pessoas": [
+        {
+          "nome": "Jorginho Mello",
+          "cargo": "Governo",
+          "partido": "PL",
+          "obs": "Eleito em 2022",
+          "tse": "2026/240002537073"
+        },
+        {
+          "nome": "Marilisa Boehm",
+          "cargo": "Vice-governo",
+          "tse": "2022/240001611128"
+        }
+      ],
+      "fonte": {
+        "nome": "Lista de governadores (Wikipédia), conferida com notícias de dezembro de 2026",
+        "url": "https://pt.wikipedia.org/wiki/Lista_de_governadores_das_unidades_federativas_do_Brasil",
+        "consulta": "2026-12-29"
+      }
+    },
+    "SP": {
+      "nota": "Segundo o UOL, o vice responde pelo governo durante as férias do governador, até 03/01/2027.",
+      "pessoas": [
+        {
+          "nome": "Tarcísio de Freitas",
+          "cargo": "Governo",
+          "partido": "REPUBLICANOS",
+          "obs": "Eleito em 2022",
+          "tse": "2026/250002541303"
+        },
+        {
+          "nome": "Felicio Ramuth",
+          "cargo": "Vice-governo",
+          "partido": "MDB",
+          "tse": "2026/250002541302"
+        }
+      ],
+      "fonte": {
+        "nome": "Lista de governadores (Wikipédia), conferida com notícias de dezembro de 2026",
+        "url": "https://pt.wikipedia.org/wiki/Lista_de_governadores_das_unidades_federativas_do_Brasil",
+        "consulta": "2026-12-29"
+      }
+    },
+    "SE": {
+      "pessoas": [
+        {
+          "nome": "Fábio Mitidieri",
+          "cargo": "Governo",
+          "partido": "PSD",
+          "obs": "Eleito em 2022",
+          "tse": "2026/260002542491"
+        },
+        {
+          "nome": "Zezinho Sobral",
+          "cargo": "Vice-governo",
+          "tse": "2026/260002540207"
+        }
+      ],
+      "fonte": {
+        "nome": "Portal oficial do governo",
+        "url": "https://www.se.gov.br",
+        "consulta": "2026-12-29"
+      }
+    },
+    "TO": {
+      "pessoas": [
+        {
+          "nome": "Wanderlei Barbosa",
+          "cargo": "Governo",
+          "partido": "REPUBLICANOS",
+          "obs": "Eleito em 2022",
+          "tse": "2022/270001652198"
+        },
+        {
+          "nome": "Laurez Moreira",
+          "cargo": "Vice-governo",
+          "tse": "2026/270002544494"
+        }
+      ],
+      "fonte": {
+        "nome": "Portal oficial do governo",
+        "url": "https://www.to.gov.br",
+        "consulta": "2026-12-29"
+      }
+    }
+  }
+}

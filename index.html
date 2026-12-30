@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Brasil em 3D: quem governa cada estado</title>
+    <meta name="description" content="Mapa 3D do Brasil para estudo: clique em um estado e veja quem ocupa o Executivo, o Legislativo e o Judiciário." />
+    <meta name="theme-color" content="#eef0ee" />
+    <script type="module" src="/src/main.js"></script>
+  </head>
+  <body>
+    <div id="cena" aria-hidden="true"></div>
+    <div id="rotulos" aria-hidden="true"></div>
+
+    <header>
+      <h1>Brasil em 3D</h1>
+      <p id="dica">Clique em um estado para ver quem o governa.</p>
+    </header>
+    <nav id="chefes" aria-label="Quem chefia cada poder"></nav>
+    <div id="ir">
+      <label for="estado">Ir para</label>
+      <select id="estado"><option value="BR">Brasil (governo federal)</option></select>
+    </div>
+
+    <main id="painel" aria-live="polite">
+      <div class="topo">
+        <button id="voltar" type="button" hidden>Voltar ao Brasil</button>
+        <h2 id="nome">Brasil</h2>
+        <p id="sub"></p>
+        <div class="periodo" role="group" aria-label="Período">
+          <button type="button" data-periodo="hoje" aria-pressed="true">No cargo hoje</button>
+          <button type="button" data-periodo="proximo" aria-pressed="false">Eleitos em 2026</button>
+        </div>
+        <div class="abas" role="tablist" aria-label="Poderes">
+          <button role="tab" id="aba-executivo" data-poder="executivo" aria-controls="conteudo" aria-selected="true">Executivo</button>
+          <button role="tab" id="aba-legislativo" data-poder="legislativo" aria-controls="conteudo" aria-selected="false" tabindex="-1">Legislativo</button>
+          <button role="tab" id="aba-judiciario" data-poder="judiciario" aria-controls="conteudo" aria-selected="false" tabindex="-1">Judiciário</button>
+        </div>
+      </div>
+      <div id="conteudo" role="tabpanel" aria-labelledby="aba-executivo" tabindex="0"></div>
+    </main>
+  </body>
+</html>
